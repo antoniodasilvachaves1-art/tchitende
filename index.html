@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tchitende — Faturação</title>
+<link rel="icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAMAAABiM0N1AAAAPFBMVEUAAABUuTL0bB1ZxDU4jzfw7q2Z1Gn8+8Nezi1yyEo7oTtYwjRUqlQA/gFYxDT5qF5ZtS+glCf8bwkHfAcceXxBAAAAFHRSTlMA/v35/f7//hr/IZkDAV/+E/4MAku2++8AAASlSURBVHjarViLdqM6DJQR5g2B5P//9c5IdsCQ9jab6KSb7elhLI1GDyMi0mkIOi6ryCwfWacaFLZ8ikQgmOq4foaUgBifyFeAAqKbvgOk3Xc8YnDTd4B0/Y5HAUDdd4A+oXvVg/070CzdMu7WPYZHYZ/WzT/ZMAzdal8v7V00qV+bvMHa42eY94BkqOsvAM2P33Dq4c95w4G/OvSdwOq/J+17Dv2K4933fr/bv+mB++sS+SUyCKN87P4TjGnof+M6uXK/vwZaQ2H1rnVYxccqmNxglWHhl5/6UdlIDpFUbnKLsW3bGOPNf3/dRg6NDa1NJjOjRxznFokRHYxQr7voGgqgZ/+/iwdVOUxDIxigAtxery6ZRxpCGrgp4c/ADKdP5/TR4ns1JToZSyBIxxlNcQGnMQyANX1o6FQFCs41iOQ4UO0RYkhO98wO4KLhYM+IUUJsd6Tl0tEWB5Lk0ijDAchxJMIbPI/IiEgkSqMQZ2cL0gFIp3kHokOIqo2MrYm9AjU60lkFz/xLjm29PwVEhpomNG06hTwFVwLUOZapmxLb9R7bIbI2KqBa+0tj6WuSqKrtMgULkvBzpLptQjSnGu0hx55hqhNGEcyn2LzKauJs1cEYGR7icy34aZSBBTUkJFGpy4F1kGzcXToBMWfaM/VJkpGoCj3FFroZTw1gyS7x+wgULWkBvhiOgiAFRwry8VVtYe4WWbrlUeTthUvRZYTjSY+CIFDWNpRTb61Agm3EXZE3V/cFCFCgx8pNDUAIokoFVFudqiHxnVfkmkV7AXKwXvk8tIQDHUiAU4f6sHtmlwJdOnPEdd4aSKQWIEkcSmFCAMRhaDvnQ3YpFElLlaaCxGsjDI/Z90pCaJsrZpfT9FRAVdrNJKjONRLVqJVeb90AQFou+t3zGrGdgegRGZboVWY6QoRKjd5yUS0ZZ3neIoKUSCAiSGuNTdmKekTJGqGikD7MLDoX1hSXhUUjkZfYkKxek4aEEkA/EbViC/V+Y1gdJ5Ua59oRyPpRExMpSB5Ih7b5v0yRr+fHPRujlZ/SJWHZ0tXeZMgk0kMOgco7vTrdjynhMDDClIpMCqAErT2SdIYZk0M+VMcld+xENJqknjVwcy2xkfALDmqf+j88Qc2iaC1n2SG4k1ubnPnGw+wAjYakcOLAoUNp5KamxrX4eLuKyaBC7tfe+zcrjUfR0zxnnkytz0B59jep4qIvAFKM23Uv+9RFLP8nWbJ3t+3Tm4iy32TT8moUnvPaPxZifSpeW2yS3QBj2RovAySEsKeu5mCSSx9IqxZQCONyfhyAit0o4bCChGo5Q5mZ4K63Vq+wA5DNtZy/IoHbxore9rcN5VKDa5+WbtkM4EDhGVuVC8pOlCqFtbxcIpe8P+5A/PHuogWDm7fW7voepeOUXM2tcQzPTYl6WHnGGPRsY/fjtZZde10lL4E2J5HdbjZ/D2AyLjz5x4vXbNN7yGtJbUR3M1rwkKnsunV9Torfr21z3t1qy1heWeZpmHY+pj9d33xO2uf8lmSmvXHjWhKQ7bYfXNxt4jpB8tEboJltRUN4rbc3zdT50ZutHB2Evsi77x/+A+S3M1H2bqv5AAAAAElFTkSuQmCC">
+<meta name="theme-color" content="#398F38">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<style>
+:root{--bg:#F1F4EC;--cd:#fff;--ink:#15181B;--mut:#5B665D;--ln:#D6DDD0;--pr:#2E7B35;--prt:#fff;--ac:#F4711F;--act:#C4560F}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#111315;--cd:#1A1D20;--ink:#EDEFEA;--mut:#9BA3A8;--ln:#2D3236;--pr:#57BE35;--prt:#0F1A10;--ac:#F4711F;--act:#FF8A4A;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 "IBM Plex Sans",system-ui,sans-serif;padding:env(safe-area-inset-top,0px) 0 env(safe-area-inset-bottom,0px)}
+.w{max-width:1040px;margin:0 auto;padding:0 16px}
+header{border-bottom:1px solid var(--ln);background:var(--cd)}
+.top{display:flex;align-items:center;gap:10px;padding:14px 0 6px}
+.brand{font:700 22px "Bricolage Grotesque",system-ui,sans-serif;display:flex;align-items:center;gap:10px}
+.brand img{height:42px;width:auto;display:block}
+.who{margin-left:auto;font-size:13px;color:var(--mut);text-align:right}
+nav{display:flex;gap:4px;overflow-x:auto}
+nav button{background:none;border:0;border-bottom:3px solid transparent;color:var(--mut);padding:8px 12px;font:500 15px "IBM Plex Sans",sans-serif;cursor:pointer;white-space:nowrap}
+nav button.on{color:var(--ink);border-color:var(--ac)}
+main{padding-top:22px;padding-bottom:60px}
+h2{font:700 20px "Bricolage Grotesque",system-ui,sans-serif;margin:0 0 12px}
+.mut{color:var(--mut)}.n{text-align:right;font-variant-numeric:tabular-nums}
+.panel{background:var(--cd);border:1px solid var(--ln);padding:16px;border-radius:6px}
+.stats{border-top:3px solid var(--pr)!important;display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));border:1px solid var(--ln);background:var(--cd);margin-bottom:20px}
+.stats div{padding:14px 16px;border-right:1px solid var(--ln)}
+.stats span{display:block;color:var(--mut);font-size:13px}
+.stats b{font:700 24px "Bricolage Grotesque",system-ui,sans-serif;font-variant-numeric:tabular-nums}
+.cols{display:grid;grid-template-columns:1.2fr 1fr;gap:20px;align-items:start}
+@media(max-width:760px){.cols{grid-template-columns:1fr}}
+.bars{display:flex;gap:10px;height:150px;align-items:stretch}
+.bars .c{flex:1;display:flex;flex-direction:column;justify-content:flex-end;font-size:12px;color:var(--mut);text-align:center}
+.bars .bar{background:var(--ac);min-height:2px;margin-bottom:4px}
+table{width:100%;border-collapse:collapse}
+th{font-weight:500;color:var(--mut);font-size:13px;text-align:left;padding:6px 8px;border-bottom:1px solid var(--ln)}
+td{padding:9px 8px;border-bottom:1px solid var(--ln)}
+tr.k{cursor:pointer}tr.k:hover td{background:color-mix(in srgb,var(--pr) 8%,transparent)}
+input,select{font:inherit;color:var(--ink);background:var(--cd);border:1px solid var(--ln);border-radius:4px;padding:8px 10px;width:100%}
+label{display:block;margin-bottom:10px;font-size:13px;color:var(--mut)}
+label input,label select{margin-top:3px;font-size:15px}
+.fr{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;align-items:end;margin-bottom:16px}
+button{font:inherit;cursor:pointer;border-radius:4px}
+button:disabled{opacity:.5;cursor:wait}
+.b{background:var(--pr);color:var(--prt);border:0;padding:10px 16px;font-weight:600}
+.g{background:none;color:var(--ink);border:1px solid var(--ln);padding:9px 14px;text-decoration:none;display:inline-block}
+.s{background:none;border:1px solid var(--ln);color:var(--ink);width:28px;height:28px;padding:0}
+:focus-visible{outline:2px solid var(--pr);outline-offset:2px}
+.chips{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
+.chip{text-align:left;padding:10px;border:1px solid var(--ln);background:var(--cd);color:var(--ink)}
+.chip b{display:block;color:var(--act);margin-top:4px}
+.chip small{color:var(--mut)}
+.ln{display:grid;grid-template-columns:1fr auto 110px;gap:10px;padding:8px 0;border-bottom:1px solid var(--ln);align-items:center}
+.sum{display:flex;justify-content:space-between;padding:4px 0}
+.sum.t{font:700 20px "Bricolage Grotesque",system-ui,sans-serif;border-top:1px solid var(--ink);margin-top:6px;padding-top:10px}
+.bar2{display:flex;gap:8px;margin-bottom:14px;flex-wrap:wrap}
+.auth{max-width:380px;margin:8vh auto 0}
+.auth .lg{width:min(320px,85%);height:auto;display:block;margin:0 0 14px}.auth h1{font:700 34px "Bricolage Grotesque",system-ui,sans-serif;margin:0 0 4px}
+.sheet{background:#fff;color:#15181B;border-left:6px solid #398F38;padding:28px;max-width:760px;margin:0 auto}
+.sheet th,.sheet td{border-color:#d9dcd5;color:#15181B}
+.sheet .hd{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-bottom:22px}
+.sheet h3{font:700 26px "Bricolage Grotesque",system-ui,sans-serif;margin:0}
+.sheet small{color:#5E666B}
+.hash{margin-top:22px;border-top:2px dashed #c9cdc5;padding-top:12px;font-size:12px;color:#5E666B;word-break:break-all}
+.hash b{font:700 18px "Bricolage Grotesque",sans-serif;color:#C4560F;margin-right:8px}
+textarea{width:100%;height:220px;font:12px/1.4 ui-monospace,monospace;background:var(--cd);color:var(--ink);border:1px solid var(--ln);padding:10px}
+#ts{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:4px;opacity:0;pointer-events:none;max-width:92vw}
+#ts.on{opacity:1}
+@media print{header,.no-print,#ts{display:none!important}body{background:#fff}main{padding:0}.sheet{border:0;max-width:none;padding:0}}
+@media(prefers-reduced-motion:no-preference){#ts{transition:opacity .2s}}
+</style>
+</head>
+<body>
+<header class="no-print" id="hd"></header>
+<main class="w" id="app"></main>
+<div id="ts" role="status"></div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script>
+const LOGO="data:image/png;base64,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";
+const SB="https://hlcswsbrgmddrhssontj.supabase.co",KEY="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImhsY3N3c2JyZ21kZHJoc3NvbnRqIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODM1MDA5NjUsImV4cCI6MjA5OTA3Njk2NX0.iMHLAk82kT4UukyjIEyGP2azdlJy0WDHI6hQEmJ2iUw";
+const sb=supabase.createClient(SB,KEY),$=q=>document.querySelector(q);
+const esc=s=>String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const f=n=>new Intl.NumberFormat("pt-PT",{minimumFractionDigits:2,maximumFractionDigits:2}).format(n)+" Kz";
+const T={FT:"Fatura",FR:"Fatura-Recibo",PP:"Pró-forma",NC:"Nota de crédito"},MS=["Jan","Fev","Mar","Abr","Mai","Jun","Jul","Ago","Set","Out","Nov","Dez"];
+let S={},view="painel",cur=[],sel=null,ftp="FT",fcl=null,fpg="Numerário",cmp=[],ncl=[],busy=false,tt;
+const tabs=[["painel","Painel"],["faturar","Faturar"],["docs","Documentos"],["cli","Clientes"],["art","Artigos"],["cmp","Compras"],["def","Equipa"]];
+const adm=()=>S.papel=="admin",sg=d=>d.tipo=="NC"?-1:1;
+const toast=m=>{const t=$("#ts");t.textContent=m;t.className="on";clearTimeout(tt);tt=setTimeout(()=>t.className="",3200)};
+const tot=l=>{let sub=0,iva=0;l.forEach(x=>{sub+=x.q*x.pr;iva+=x.q*x.pr*x.iva/100});return{sub,iva,tot:sub+iva}};
+const ld=()=>{const x=new Date();return x.getFullYear()+"-"+String(x.getMonth()+1).padStart(2,"0")+"-"+String(x.getDate()).padStart(2,"0")};
+const go=v=>{view=v;render()};
+const run=async fn=>{if(busy)return;busy=true;try{await fn()}catch(e){toast(e.message||"Ocorreu um erro.")}busy=false};
+
+async function boot(){
+ const{data:{session}}=await sb.auth.getSession();
+ if(!session){S={};return go("auth")}
+ S.user=session.user;
+ const{data:m,error}=await sb.from("tch_membros").select("papel,tch_empresas(id,nome,nif,endereco)").eq("user_id",session.user.id).limit(1);
+ if(error)return toast(error.message);
+ if(!m.length)return go("setup");
+ S.emp=m[0].tch_empresas;S.papel=m[0].papel;await load();
+ go(view=="auth"||view=="setup"?"painel":view)}
+async function load(){
+ const e=S.emp.id,q=t=>sb.from(t).select("*").eq("empresa_id",e);
+ const[c,a,d,p,m]=await Promise.all([q("tch_clientes").order("nome"),q("tch_artigos").order("nome"),q("tch_documentos").order("criado",{ascending:false}).limit(1000),q("tch_compras").order("criado",{ascending:false}).limit(100),q("tch_membros")]);
+ S.cli=c.data||[];S.art=a.data||[];S.docs=d.data||[];S.cmp=p.data||[];S.mem=m.data||[];
+ if(!S.cli.find(x=>x.id==fcl))fcl=S.cli[0]&&S.cli[0].id}
+sb.auth.onAuthStateChange(ev=>{if(ev!="TOKEN_REFRESHED")setTimeout(boot,0)});
+
+function render(){
+ $("#hd").innerHTML=!S.emp?"":`<div class="w"><div class="top"><div class="brand"><img src="${LOGO}" alt="Tchitende"></div>${S.emp?`<div class="who">${esc(S.emp.nome)}<br>${esc(S.user.email)} · <a href="#" onclick="sair();return false" style="color:inherit">Sair</a></div>`:""}</div>${S.emp?`<nav>${tabs.map(t=>`<button class="${t[0]==view?"on":""}" onclick="go('${t[0]}')">${t[1]}</button>`).join("")}</nav>`:""}</div>`;
+ $("#app").innerHTML=V[view]();scrollTo(0,0)}
+async function sair(){await sb.auth.signOut()}
+const em=()=>$("#em").value.trim(),pw=()=>$("#pw").value;
+const entrar=()=>run(async()=>{const{error}=await sb.auth.signInWithPassword({email:em(),password:pw()});if(error)toast("Email ou palavra-passe incorretos.")});
+const registar=()=>run(async()=>{if(pw().length<8)return toast("A palavra-passe precisa de pelo menos 8 caracteres.");const{data,error}=await sb.auth.signUp({email:em(),password:pw()});if(error)return toast(error.message);if(!data.session)toast("Conta criada. Confirme o email e depois entre.")});
+const criarEmp=()=>run(async()=>{const{error}=await sb.rpc("tch_criar_empresa",{p_nome:$("#en").value,p_nif:$("#ef").value,p_end:$("#ee").value});if(error)return toast(error.message);await boot()});
+
+function add(id){const p=S.art.find(x=>x.id==id),l=cur.find(x=>x.pid==id),q=(l?l.q:0)+1;
+ if(p.stock!=null&&q>p.stock&&ftp!="PP")return toast("Sem stock suficiente de “"+p.nome+"”.");
+ if(l)l.q=q;else cur.push({pid:id,nome:p.nome,q:1,pr:+p.preco,iva:+p.iva});render()}
+function qty(i,d){cur[i].q+=d;if(cur[i].q<=0)cur.splice(i,1);render()}
+const emit=()=>run(async()=>{
+ if(!cur.length)return toast("Adicione pelo menos um artigo.");
+ const{data,error}=await sb.rpc("tch_emitir",{p_empresa:S.emp.id,p_tipo:ftp,p_cliente:fcl,p_linhas:cur,p_pag:ftp=="FR"?fpg:null});
+ if(error)return toast(error.message);
+ cur=[];await load();sel=data.id;go("doc")});
+function startNC(){const d=S.docs.find(x=>x.id==sel);ncl=d.linhas.map(l=>({...l,max:l.q}));go("nc")}
+const emitNC=()=>run(async()=>{
+ const d=S.docs.find(x=>x.id==sel),ls=ncl.filter(l=>l.q>0).map(({max,...r})=>r);
+ if(!ls.length)return toast("Indique pelo menos uma quantidade a creditar.");
+ const{data,error}=await sb.rpc("tch_emitir",{p_empresa:S.emp.id,p_tipo:"NC",p_cliente:d.cliente.id,p_linhas:ls,p_ref:d.id,p_motivo:$("#mt").value});
+ if(error)return toast(error.message);
+ await load();sel=data.id;go("doc")});
+const addCli=()=>run(async()=>{const n=$("#cn").value.trim();if(!n)return toast("Indique o nome do cliente.");
+ const{error}=await sb.from("tch_clientes").insert({empresa_id:S.emp.id,nome:n,nif:$("#cf").value.trim()||"999999999",tel:$("#ct").value.trim()});if(error)return toast(error.message);await load();render()});
+const delRow=(t,id)=>run(async()=>{const{error}=await sb.from(t).delete().eq("id",id);if(error)return toast("Não foi possível remover.");await load();render()});
+const addArt=()=>run(async()=>{const n=$("#pn").value.trim(),p=parseFloat($("#pp").value),s=$("#ps").value.trim();if(!n||isNaN(p))return toast("Indique o nome e o preço (sem IVA).");
+ const{error}=await sb.from("tch_artigos").insert({empresa_id:S.emp.id,nome:n,preco:p,iva:+$("#pi").value,stock:s===""?null:+s});if(error)return toast(error.message);await load();render()});
+function addCmp(){const a=S.art.find(x=>x.id==$("#ca").value),q=+$("#cq").value,c=+$("#cc").value;if(!a||q<=0)return toast("Escolha o artigo e a quantidade.");cmp.push({pid:a.id,nome:a.nome,q,custo:c||0});render()}
+const regCmp=()=>run(async()=>{const{error}=await sb.rpc("tch_registar_compra",{p_empresa:S.emp.id,p_fornecedor:$("#cfo").value,p_linhas:cmp});if(error)return toast(error.message);cmp=[];await load();toast("Compra registada e stock atualizado.");render()});
+const addMem=()=>run(async()=>{const{error}=await sb.rpc("tch_adicionar_membro",{p_empresa:S.emp.id,p_email:$("#me").value,p_papel:$("#mp").value});if(error)return toast(error.message);await load();render()});
+const saveEmp=()=>run(async()=>{const o={nome:$("#en").value.trim(),nif:$("#ef").value.trim(),endereco:$("#ee").value.trim()};const{error}=await sb.from("tch_empresas").update(o).eq("id",S.emp.id);if(error)return toast(error.message);Object.assign(S.emp,o);toast("Dados guardados.");render()});
+function saft(){const r=S.docs.filter(d=>d.tipo!="PP");
+ $("#sx").value=`<?xml version="1.0" encoding="UTF-8"?>\n<AuditFile>\n <Header><CompanyID>${esc(S.emp.nif)}</CompanyID><CompanyName>${esc(S.emp.nome)}</CompanyName><FiscalYear>${new Date().getFullYear()}</FiscalYear></Header>\n <SourceDocuments><SalesInvoices><NumberOfEntries>${r.length}</NumberOfEntries><TotalNet>${r.reduce((s,d)=>s+sg(d)*d.subtotal,0).toFixed(2)}</TotalNet>\n${r.map(d=>`  <Invoice><InvoiceNo>${d.no}</InvoiceNo><InvoiceType>${d.tipo}</InvoiceType><InvoiceDate>${d.data}</InvoiceDate><Hash>${d.hash}</Hash>${d.ref_id?`<Reference>${esc((S.docs.find(x=>x.id==d.ref_id)||{}).no||"")}</Reference>`:""}<CustomerTaxID>${esc(d.cliente.nif)}</CustomerTaxID>${d.linhas.map((l,i)=>`<Line><LineNumber>${i+1}</LineNumber><ProductDescription>${esc(l.nome)}</ProductDescription><Quantity>${l.q}</Quantity><UnitPrice>${l.pr}</UnitPrice><TaxPercentage>${l.iva}</TaxPercentage></Line>`).join("")}<DocumentTotals><TaxPayable>${d.iva}</TaxPayable><NetTotal>${d.subtotal}</NetTotal><GrossTotal>${d.total}</GrossTotal></DocumentTotals></Invoice>`).join("\n")}\n </SalesInvoices></SourceDocuments>\n</AuditFile>`}
+async function cp(){try{await navigator.clipboard.writeText($("#sx").value);toast("XML copiado.")}catch(e){$("#sx").select();toast("Selecione e copie o texto.")}}
+const wa=d=>"https://wa.me/"+(d.cliente.tel||"").replace(/\D/g,"")+"?text="+encodeURIComponent(d.no+" — total "+f(d.total));
+const rm=(t,id)=>adm()?`<button class="g" onclick="delRow('${t}','${id}')">Remover</button>`:"";
+
+const V={
+auth(){return `<div class="auth"><img class="lg" src="${LOGO}" alt="Tchitende"><p class="mut" style="margin-top:0">Faturação para a sua empresa, na nuvem.</p><div class="panel"><label>Email<input id="em" type="email" autocomplete="email"></label><label>Palavra-passe<input id="pw" type="password" autocomplete="current-password"></label><div class="bar2" style="margin:0"><button class="b" onclick="entrar()">Entrar</button><button class="g" onclick="registar()">Criar conta</button></div></div></div>`},
+setup(){return `<div class="auth"><img class="lg" src="${LOGO}" alt="Tchitende"><h1>A sua empresa</h1><p class="mut" style="margin-top:0">Estes dados aparecem nas faturas. Pode alterá-los depois.</p><div class="panel"><label>Nome da empresa<input id="en"></label><label>NIF<input id="ef" inputmode="numeric"></label><label>Morada<input id="ee"></label><button class="b" onclick="criarEmp()">Criar empresa</button></div></div>`},
+painel(){
+ const real=S.docs.filter(d=>d.tipo!="PP"),now=new Date(),hj=ld(),ym=hj.slice(0,7),sum=a=>a.reduce((s,d)=>s+sg(d)*d.total,0);
+ const ms=[];for(let i=5;i>=0;i--){const x=new Date(now.getFullYear(),now.getMonth()-i,1),k=x.getFullYear()+"-"+String(x.getMonth()+1).padStart(2,"0");ms.push([MS[x.getMonth()],Math.max(0,sum(real.filter(d=>d.data.startsWith(k))))])}
+ const mx=Math.max(...ms.map(m=>m[1]),1),m={};real.filter(d=>d.tipo!="NC").forEach(d=>d.linhas.forEach(l=>m[l.nome]=(m[l.nome]||0)+l.q));
+ const top=Object.entries(m).sort((a,b)=>b[1]-a[1]).slice(0,5),low=S.art.filter(p=>p.stock!=null&&p.stock<=10);
+ return `<div class="stats"><div><span>Faturação total</span><b>${f(sum(real))}</b></div><div><span>Este mês</span><b>${f(sum(real.filter(d=>d.data.startsWith(ym))))}</b></div><div><span>Hoje</span><b>${f(sum(real.filter(d=>d.data==hj)))}</b></div><div><span>IVA liquidado</span><b>${f(real.reduce((s,d)=>s+sg(d)*d.iva,0))}</b></div></div>
+ ${S.docs.length?"":`<div class="panel" style="margin-bottom:20px"><b>Ainda não emitiu nenhum documento.</b><p class="mut" style="margin:4px 0 12px">${S.art.length?"Escolha os artigos e emita a primeira fatura.":"Comece por registar os seus artigos."}</p><button class="b" onclick="go('${S.art.length?"faturar":"art"}')">${S.art.length?"Emitir primeira fatura":"Registar artigos"}</button></div>`}
+ <div class="cols"><section class="panel"><h2>Últimos 6 meses</h2><div class="bars">${ms.map(x=>`<div class="c"><div class="bar" style="height:${x[1]/mx*100}%" title="${f(x[1])}"></div>${x[0]}</div>`).join("")}</div></section>
+ <section class="panel"><h2>Mais vendidos</h2>${top.length?top.map(t=>`<div class="sum"><span>${esc(t[0])}</span><b>${t[1]} un.</b></div>`).join(""):'<p class="mut">Sem vendas registadas.</p>'}
+ ${low.length?`<h2 style="margin-top:18px">Stock baixo</h2>${low.map(p=>`<div class="sum"><span>${esc(p.nome)}</span><b>${p.stock}</b></div>`).join("")}`:""}</section></div>`},
+faturar(){
+ const t=tot(cur);
+ return `<div class="cols"><section><h2>Artigos</h2><div class="chips">${S.art.map(p=>`<button class="chip" onclick="add('${p.id}')">${esc(p.nome)}<b>${f(p.preco)}</b><small>${p.stock==null?"Serviço":p.stock+" em stock"}${+p.iva?"":" · isento"}</small></button>`).join("")||'<p class="mut">Registe artigos no separador Artigos.</p>'}</div></section>
+ <section class="panel"><h2>Novo documento</h2>
+ <div class="fr"><label>Tipo<select onchange="ftp=this.value">${["FT","FR","PP"].map(k=>`<option value="${k}" ${k==ftp?"selected":""}>${T[k]}</option>`).join("")}</select></label>
+ <label>Cliente<select onchange="fcl=this.value">${S.cli.map(c=>`<option value="${c.id}" ${c.id==fcl?"selected":""}>${esc(c.nome)}</option>`).join("")}</select></label>
+ <label>Pagamento (Fatura-Recibo)<select onchange="fpg=this.value">${["Numerário","TPA / Multicaixa","Transferência"].map(p=>`<option ${p==fpg?"selected":""}>${p}</option>`).join("")}</select></label></div>
+ ${cur.length?cur.map((l,i)=>`<div class="ln"><span>${esc(l.nome)}<br><small class="mut">${f(l.pr)} · IVA ${l.iva}%</small></span><span><button class="s" onclick="qty(${i},-1)" aria-label="Menos">−</button> ${l.q} <button class="s" onclick="qty(${i},1)" aria-label="Mais">+</button></span><span class="n">${f(l.q*l.pr*(1+l.iva/100))}</span></div>`).join(""):'<p class="mut">Toque num artigo para o adicionar.</p>'}
+ <div class="sum"><span>Subtotal</span><span>${f(t.sub)}</span></div><div class="sum"><span>IVA</span><span>${f(t.iva)}</span></div><div class="sum t"><span>Total</span><span>${f(t.tot)}</span></div>
+ <button class="b" style="width:100%;margin-top:14px" onclick="emit()">Emitir documento</button></section></div>`},
+docs(){
+ return `<h2>Documentos</h2>${S.docs.length?`<div class="panel" style="overflow-x:auto"><table><tr><th>Número</th><th>Data</th><th>Cliente</th><th class="n">Total</th></tr>${S.docs.map(d=>`<tr class="k" onclick="sel='${d.id}';go('doc')"><td><b>${d.no}</b><br><small class="mut">${T[d.tipo]}</small></td><td>${d.data}</td><td>${esc(d.cliente.nome)}</td><td class="n">${d.tipo=="NC"?"−":""}${f(d.total)}</td></tr>`).join("")}</table></div>`:'<p class="mut">Nenhum documento emitido.</p>'}`},
+doc(){
+ const d=S.docs.find(x=>x.id==sel);if(!d)return"<p>Documento não encontrado.</p>";
+ const g={},rf=d.ref_id&&S.docs.find(x=>x.id==d.ref_id),ncs=S.docs.filter(x=>x.ref_id==d.id);
+ d.linhas.forEach(l=>{g[l.iva]=g[l.iva]||{b:0,i:0};g[l.iva].b+=l.q*l.pr;g[l.iva].i+=l.q*l.pr*l.iva/100});
+ return `<div class="bar2 no-print"><button class="g" onclick="go('docs')">Voltar</button><button class="b" onclick="print()">Imprimir / PDF</button>${d.cliente.tel?`<a class="g" href="${wa(d)}" target="_blank" rel="noopener">Enviar por WhatsApp</a>`:""}${d.tipo=="FT"||d.tipo=="FR"?`<button class="g" onclick="startNC()">Emitir nota de crédito</button>`:""}</div>
+ <article class="sheet"><div class="hd"><div><b>${esc(S.emp.nome)}</b><br><small>NIF ${esc(S.emp.nif)}<br>${esc(S.emp.endereco)}</small></div><div style="text-align:right"><h3>${T[d.tipo]}</h3><b>${d.no}</b><br><small>${d.data}</small></div></div>
+ <p><small>Cliente</small><br><b>${esc(d.cliente.nome)}</b> · NIF ${esc(d.cliente.nif)}</p>
+ ${rf?`<p><small>Referente a ${rf.no}. Motivo: ${esc(d.motivo)}</small></p>`:""}
+ <table><tr><th>Descrição</th><th class="n">Qtd</th><th class="n">Preço</th><th class="n">IVA</th><th class="n">Total</th></tr>${d.linhas.map(l=>`<tr><td>${esc(l.nome)}</td><td class="n">${l.q}</td><td class="n">${f(l.pr)}</td><td class="n">${l.iva}%</td><td class="n">${f(l.q*l.pr)}</td></tr>`).join("")}</table>
+ <div style="display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;margin-top:16px"><div><small>Resumo de IVA</small>${Object.keys(g).map(k=>`<div style="font-size:13px">${k==0?"Isento":k+"%"}: incidência ${f(g[k].b)} · imposto ${f(g[k].i)}</div>`).join("")}${d.pagamento?`<div style="font-size:13px;margin-top:6px">Pago por: ${esc(d.pagamento)}</div>`:""}${ncs.length?`<div style="font-size:13px;margin-top:6px">Notas de crédito: ${ncs.map(x=>x.no).join(", ")}</div>`:""}</div>
+ <div style="min-width:220px"><div class="sum"><span>Subtotal</span><span>${f(d.subtotal)}</span></div><div class="sum"><span>IVA</span><span>${f(d.iva)}</span></div><div class="sum t"><span>Total</span><span>${f(d.total)}</span></div></div></div>
+ <div class="hash"><b>${d.hash.slice(0,4).toUpperCase()}</b>Documento de demonstração, sem validade fiscal.<br>${d.hash}</div></article>`},
+nc(){
+ const d=S.docs.find(x=>x.id==sel);
+ return `<h2>Nota de crédito sobre ${d.no}</h2><div class="panel"><label>Motivo<input id="mt" placeholder="Ex.: devolução de mercadoria"></label>
+ ${ncl.map((l,i)=>`<div class="ln"><span>${esc(l.nome)}<br><small class="mut">Faturado: ${l.max} · ${f(l.pr)}</small></span><span><input type="number" min="0" max="${l.max}" step="any" value="${l.q}" style="width:90px" onchange="ncl[${i}].q=Math.min(Math.max(+this.value,0),ncl[${i}].max)" aria-label="Quantidade a creditar"></span><span></span></div>`).join("")}
+ <div class="bar2" style="margin:14px 0 0"><button class="b" onclick="emitNC()">Emitir nota de crédito</button><button class="g" onclick="go('doc')">Cancelar</button></div></div>`},
+cli(){
+ return `<h2>Clientes</h2><div class="panel"><div class="fr"><label>Nome<input id="cn"></label><label>NIF<input id="cf" inputmode="numeric"></label><label>Telefone / WhatsApp<input id="ct" inputmode="tel" placeholder="244923000000"></label><button class="b" onclick="addCli()">Guardar cliente</button></div>
+ <table><tr><th>Nome</th><th>NIF</th><th>Telefone</th><th></th></tr>${S.cli.map(c=>`<tr><td>${esc(c.nome)}</td><td>${esc(c.nif)}</td><td>${esc(c.tel)}</td><td class="n">${c.nif=="999999999"?"":rm("tch_clientes",c.id)}</td></tr>`).join("")}</table></div>`},
+art(){
+ return `<h2>Artigos e stock</h2><div class="panel"><div class="fr"><label>Nome<input id="pn"></label><label>Preço sem IVA (Kz)<input id="pp" type="number" min="0" step="any"></label><label>IVA<select id="pi"><option value="14">14%</option><option value="7">7%</option><option value="0">Isento</option></select></label><label>Stock (vazio = serviço)<input id="ps" type="number" min="0"></label><button class="b" onclick="addArt()">Guardar artigo</button></div>
+ <div style="overflow-x:auto"><table><tr><th>Artigo</th><th class="n">Preço</th><th class="n">IVA</th><th class="n">Stock</th><th></th></tr>${S.art.map(p=>`<tr><td>${esc(p.nome)}</td><td class="n">${f(p.preco)}</td><td class="n">${+p.iva}%</td><td class="n">${p.stock==null?"Serviço":p.stock}</td><td class="n">${rm("tch_artigos",p.id)}</td></tr>`).join("")}</table></div></div>`},
+cmp(){
+ const st=S.art.filter(a=>a.stock!=null);
+ return `<h2>Compras</h2><div class="cols"><section class="panel"><label>Fornecedor<input id="cfo"></label><div class="fr"><label>Artigo<select id="ca">${st.map(a=>`<option value="${a.id}">${esc(a.nome)}</option>`).join("")}</select></label><label>Quantidade<input id="cq" type="number" min="0" step="any" value="1"></label><label>Custo unitário (Kz)<input id="cc" type="number" min="0" step="any"></label><button class="g" onclick="addCmp()">Adicionar</button></div>
+ ${cmp.length?cmp.map((l,i)=>`<div class="sum"><span>${esc(l.nome)} × ${l.q}</span><span>${f(l.q*l.custo)}</span></div>`).join(""):'<p class="mut">Só os artigos com stock aparecem aqui.</p>'}
+ <button class="b" style="margin-top:12px" onclick="regCmp()">Registar compra</button></section>
+ <section class="panel"><h2>Histórico</h2>${S.cmp.length?S.cmp.map(c=>`<div class="sum"><span>${esc(c.fornecedor)}<br><small class="mut">${c.criado.slice(0,10)}</small></span><b>${f(c.total)}</b></div>`).join(""):'<p class="mut">Sem compras registadas.</p>'}</section></div>`},
+def(){
+ const ro=adm()?"":"disabled";
+ return `<h2>Equipa e definições</h2><div class="cols"><section class="panel"><h3 style="margin:0 0 8px">Empresa</h3><label>Nome<input id="en" value="${esc(S.emp.nome)}" ${ro}></label><label>NIF<input id="ef" value="${esc(S.emp.nif)}" ${ro}></label><label>Morada<input id="ee" value="${esc(S.emp.endereco)}" ${ro}></label>${adm()?`<button class="b" onclick="saveEmp()">Guardar</button>`:'<p class="mut">Só administradores podem alterar.</p>'}
+ <h3 style="margin:22px 0 8px">Utilizadores</h3>${S.mem.map(m=>`<div class="sum"><span>${esc(m.email)}</span><span class="mut">${m.papel=="admin"?"Administrador":"Operador"}</span></div>`).join("")}
+ ${adm()?`<div class="fr" style="margin-top:12px"><label>Email (já registado)<input id="me" type="email"></label><label>Papel<select id="mp"><option value="operador">Operador</option><option value="admin">Administrador</option></select></label><button class="g" onclick="addMem()">Adicionar</button></div>`:""}</section>
+ <section class="panel"><h3 style="margin:0 0 8px">Exportação SAF-T (simplificada)</h3><p class="mut" style="margin-top:0">Gera uma estrutura XML com os documentos emitidos. Não substitui o ficheiro SAF-T (AO) validado pela AGT.</p><button class="b" onclick="saft()">Gerar XML</button> <button class="g" onclick="cp()">Copiar</button><textarea id="sx" style="margin-top:10px" aria-label="XML SAF-T"></textarea></section></div>`}
+};
+boot();
+</script>
+</body>
+</html>
