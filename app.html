@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tchitende — Faturação</title>
+<link rel="icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAMAAABiM0N1AAAAPFBMVEUAAABUuTL0bB1ZxDU4jzfw7q2Z1Gn8+8Nezi1yyEo7oTtYwjRUqlQA/gFYxDT5qF5ZtS+glCf8bwkHfAcceXxBAAAAFHRSTlMA/v35/f7//hr/IZkDAV/+E/4MAku2++8AAASlSURBVHjarViLdqM6DJQR5g2B5P//9c5IdsCQ9jab6KSb7elhLI1GDyMi0mkIOi6ryCwfWacaFLZ8ikQgmOq4foaUgBifyFeAAqKbvgOk3Xc8YnDTd4B0/Y5HAUDdd4A+oXvVg/070CzdMu7WPYZHYZ/WzT/ZMAzdal8v7V00qV+bvMHa42eY94BkqOsvAM2P33Dq4c95w4G/OvSdwOq/J+17Dv2K4933fr/bv+mB++sS+SUyCKN87P4TjGnof+M6uXK/vwZaQ2H1rnVYxccqmNxglWHhl5/6UdlIDpFUbnKLsW3bGOPNf3/dRg6NDa1NJjOjRxznFokRHYxQr7voGgqgZ/+/iwdVOUxDIxigAtxery6ZRxpCGrgp4c/ADKdP5/TR4ns1JToZSyBIxxlNcQGnMQyANX1o6FQFCs41iOQ4UO0RYkhO98wO4KLhYM+IUUJsd6Tl0tEWB5Lk0ijDAchxJMIbPI/IiEgkSqMQZ2cL0gFIp3kHokOIqo2MrYm9AjU60lkFz/xLjm29PwVEhpomNG06hTwFVwLUOZapmxLb9R7bIbI2KqBa+0tj6WuSqKrtMgULkvBzpLptQjSnGu0hx55hqhNGEcyn2LzKauJs1cEYGR7icy34aZSBBTUkJFGpy4F1kGzcXToBMWfaM/VJkpGoCj3FFroZTw1gyS7x+wgULWkBvhiOgiAFRwry8VVtYe4WWbrlUeTthUvRZYTjSY+CIFDWNpRTb61Agm3EXZE3V/cFCFCgx8pNDUAIokoFVFudqiHxnVfkmkV7AXKwXvk8tIQDHUiAU4f6sHtmlwJdOnPEdd4aSKQWIEkcSmFCAMRhaDvnQ3YpFElLlaaCxGsjDI/Z90pCaJsrZpfT9FRAVdrNJKjONRLVqJVeb90AQFou+t3zGrGdgegRGZboVWY6QoRKjd5yUS0ZZ3neIoKUSCAiSGuNTdmKekTJGqGikD7MLDoX1hSXhUUjkZfYkKxek4aEEkA/EbViC/V+Y1gdJ5Ua59oRyPpRExMpSB5Ih7b5v0yRr+fHPRujlZ/SJWHZ0tXeZMgk0kMOgco7vTrdjynhMDDClIpMCqAErT2SdIYZk0M+VMcld+xENJqknjVwcy2xkfALDmqf+j88Qc2iaC1n2SG4k1ubnPnGw+wAjYakcOLAoUNp5KamxrX4eLuKyaBC7tfe+zcrjUfR0zxnnkytz0B59jep4qIvAFKM23Uv+9RFLP8nWbJ3t+3Tm4iy32TT8moUnvPaPxZifSpeW2yS3QBj2RovAySEsKeu5mCSSx9IqxZQCONyfhyAit0o4bCChGo5Q5mZ4K63Vq+wA5DNtZy/IoHbxore9rcN5VKDa5+WbtkM4EDhGVuVC8pOlCqFtbxcIpe8P+5A/PHuogWDm7fW7voepeOUXM2tcQzPTYl6WHnGGPRsY/fjtZZde10lL4E2J5HdbjZ/D2AyLjz5x4vXbNN7yGtJbUR3M1rwkKnsunV9Torfr21z3t1qy1heWeZpmHY+pj9d33xO2uf8lmSmvXHjWhKQ7bYfXNxt4jpB8tEboJltRUN4rbc3zdT50ZutHB2Evsi77x/+A+S3M1H2bqv5AAAAAElFTkSuQmCC">
+<meta name="theme-color" content="#398F38">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<style>
+:root{--bg:#F5F7F4;--cd:#fff;--ink:#101828;--mut:#667085;--ln:#E4E8E2;--pr:#2E7B35;--prh:#256A2B;--prt:#fff;--prs:#EBF4EA;--ac:#F4711F;--act:#C4560F;--acs:#FEF0E6;--gs:#EEF0F2;--gt:#475467;--sh:0 1px 2px rgba(16,24,40,.05),0 1px 3px rgba(16,24,40,.06);--r:12px}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0D1210;--cd:#151B17;--ink:#ECEFEC;--mut:#98A29B;--ln:#26302A;--pr:#57BE35;--prh:#6AD147;--prt:#0F1A10;--prs:#18281B;--ac:#F4711F;--act:#FF8A4A;--acs:#2B1D12;--gs:#1F2623;--gt:#98A29B;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0D1210;--cd:#151B17;--ink:#ECEFEC;--mut:#98A29B;--ln:#26302A;--pr:#57BE35;--prh:#6AD147;--prt:#0F1A10;--prs:#18281B;--ac:#F4711F;--act:#FF8A4A;--acs:#2B1D12;--gs:#1F2623;--gt:#98A29B;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 "IBM Plex Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased;padding-top:env(safe-area-inset-top,0px)}
+h1,h2,h3{font-family:"Bricolage Grotesque","IBM Plex Sans",system-ui,sans-serif;letter-spacing:-.01em}
+h1{font-size:28px;margin:0;font-weight:700}h2{font-size:18px;margin:0 0 14px;font-weight:700}h3{font-size:16px;margin:0 0 10px}
+.mut{color:var(--mut)}.n{text-align:right;font-variant-numeric:tabular-nums}
+svg{width:19px;height:19px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+#shell{display:grid;grid-template-columns:252px minmax(0,1fr);min-height:100vh}
+#hd{background:#0E2A15;color:#fff;display:flex;flex-direction:column;padding:20px 14px;position:sticky;top:0;height:100vh;align-self:start}
+.logo img{height:44px;width:auto;display:block;margin:0 8px 26px}
+#hd nav{display:flex;flex-direction:column;gap:3px;flex:1}
+#hd nav button{display:flex;align-items:center;gap:12px;padding:10px 12px;border:0;background:none;color:rgba(255,255,255,.76);font:500 14.5px "IBM Plex Sans",sans-serif;border-radius:9px;text-align:left;width:100%;position:relative}
+#hd nav button:hover{background:rgba(255,255,255,.09);color:#fff}
+#hd nav button.on{background:rgba(255,255,255,.14);color:#fff;font-weight:600}
+#hd nav button.on::before{content:"";position:absolute;left:-14px;top:8px;bottom:8px;width:4px;border-radius:0 4px 4px 0;background:var(--ac)}
+.usr{border-top:1px solid rgba(255,255,255,.15);padding-top:14px;font-size:13px;display:flex;flex-direction:column;gap:2px}
+.usr b{font-size:14px}.usr small{color:rgba(255,255,255,.62);word-break:break-all}
+.usr button{margin-top:10px;display:flex;align-items:center;gap:8px;background:none;border:1px solid rgba(255,255,255,.28);color:#fff;padding:8px 12px;font:500 13.5px "IBM Plex Sans",sans-serif}
+.tb{display:flex;align-items:center;gap:12px;padding:14px 32px;border-bottom:1px solid var(--ln);background:color-mix(in srgb,var(--cd) 88%,transparent);backdrop-filter:blur(10px);position:sticky;top:0;z-index:5}
+.tl{display:none}.tl img{height:30px;display:block}
+.crumb{font-size:14px;color:var(--mut);display:flex;gap:8px;align-items:center;margin-right:auto}.crumb b{color:var(--ink);font-weight:600}
+.act{display:flex;gap:8px}.mob{display:none!important}
+main{padding:28px 32px 90px;max-width:1180px;width:100%}
+.ph{margin-bottom:22px}.ph p{margin:4px 0 0}
+.panel{background:var(--cd);border:1px solid var(--ln);border-radius:var(--r);padding:20px;box-shadow:var(--sh)}
+.ch{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}.ch h2{margin:0}
+.empty{text-align:center;padding:34px 20px}.empty h2{margin-bottom:6px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px;margin-bottom:22px}
+.stats div{background:var(--cd);border:1px solid var(--ln);border-radius:var(--r);padding:18px 18px 18px 24px;box-shadow:var(--sh);position:relative;overflow:hidden}
+.stats div::before{content:"";position:absolute;left:0;top:0;bottom:0;width:5px;background:var(--pr)}
+.stats div:nth-child(2)::before{background:var(--ac)}.stats div:nth-child(4)::before{background:#F2C14E}
+.stats span{display:block;color:var(--mut);font-size:13px;margin-bottom:4px}
+.stats b{font:700 24px "Bricolage Grotesque",system-ui,sans-serif;font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+.cols{display:grid;grid-template-columns:1.3fr 1fr;gap:20px;align-items:start}
+.bars{display:flex;gap:12px;height:190px;align-items:stretch}
+.bars .c{flex:1;display:flex;flex-direction:column;justify-content:flex-end;font-size:12px;color:var(--mut);text-align:center}
+.bars .bar{background:linear-gradient(180deg,var(--ac),color-mix(in srgb,var(--ac) 65%,#fff));min-height:3px;margin:3px 0 6px;border-radius:6px 6px 2px 2px}
+.bv{font-size:11.5px;color:var(--ink);font-weight:600;min-height:17px}
+.pg{margin-bottom:14px}.pgt{display:flex;justify-content:space-between;font-size:14px;margin-bottom:6px}
+.pgb{height:6px;background:var(--prs);border-radius:99px}.pgb i{display:block;height:100%;background:var(--pr);border-radius:99px}
+table{width:100%;border-collapse:collapse}
+th{font-weight:600;color:var(--mut);font-size:12px;letter-spacing:.04em;text-transform:uppercase;text-align:left;padding:8px 10px;border-bottom:1px solid var(--ln)}
+td{padding:12px 10px;border-bottom:1px solid var(--ln);vertical-align:middle}
+tr:last-child td{border-bottom:0}
+tr.k{cursor:pointer}tr.k:hover td{background:var(--prs)}
+.tag{display:inline-block;padding:2px 9px;border-radius:99px;font-size:11.5px;font-weight:600;background:var(--prs);color:var(--pr)}
+.tag.PP{background:var(--gs);color:var(--gt)}.tag.NC{background:var(--acs);color:var(--act)}
+input,select{font:inherit;color:var(--ink);background:var(--cd);border:1px solid var(--ln);border-radius:9px;padding:10px 12px;width:100%;transition:border-color .15s,box-shadow .15s}
+input:focus,select:focus{outline:0;border-color:var(--pr);box-shadow:0 0 0 3px color-mix(in srgb,var(--pr) 20%,transparent)}
+label{display:block;margin-bottom:12px;font-size:13px;font-weight:500;color:var(--mut)}
+label input,label select{margin-top:5px;font-size:15px}
+.fr{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;align-items:end;margin-bottom:18px}.fr label{margin:0}
+button{font:inherit;cursor:pointer;border-radius:9px}button:disabled{opacity:.55;cursor:wait}
+.b{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--pr);color:var(--prt);border:0;padding:10px 18px;font-weight:600;box-shadow:var(--sh);transition:background .15s}
+.b:hover{background:var(--prh)}
+.g{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--cd);color:var(--ink);border:1px solid var(--ln);padding:9px 14px;text-decoration:none;font-weight:500}
+.g:hover{background:var(--prs)}
+.s{background:var(--cd);border:1px solid var(--ln);color:var(--ink);width:30px;height:30px;padding:0;font-size:16px}
+:focus-visible{outline:2px solid var(--pr);outline-offset:2px}
+.chips{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:10px}
+.chip{text-align:left;padding:14px;border:1px solid var(--ln);background:var(--cd);color:var(--ink);border-radius:var(--r);box-shadow:var(--sh);font-weight:500;transition:transform .12s,border-color .12s}
+.chip:hover{border-color:var(--pr);transform:translateY(-1px)}
+.chip b{display:block;color:var(--act);margin-top:6px;font-size:15px}.chip small{color:var(--mut);font-weight:400}
+.ln{display:grid;grid-template-columns:1fr auto 120px;gap:12px;padding:12px 0;border-bottom:1px solid var(--ln);align-items:center}
+.sum{display:flex;justify-content:space-between;padding:5px 0}
+.sum.t{font:700 22px "Bricolage Grotesque",system-ui,sans-serif;border-top:1px solid var(--ln);margin-top:8px;padding-top:14px}
+.bar2{display:flex;gap:8px;margin-bottom:16px;flex-wrap:wrap}
+.sheet{background:#fff;color:#101828;border:1px solid #E4E8E2;border-top:8px solid #2E7B35;border-radius:4px 4px 14px 14px;padding:44px;max-width:820px;margin:0 auto;box-shadow:0 12px 36px rgba(16,24,40,.10)}
+.sheet th{background:#F1F6F1;color:#2E5B33;border-color:#dfe6dc}.sheet td{border-color:#edf0ea;color:#101828}
+.sheet .hd{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;margin-bottom:28px;padding-bottom:22px;border-bottom:1px solid #E4E8E2}
+.sheet h3{font:700 30px "Bricolage Grotesque",sans-serif;margin:0;color:#2E7B35}
+.sheet small{color:#667085}.sheet .sum.t{border-top:2px solid #2E7B35;color:#101828}
+.hash{margin-top:28px;border-top:2px dashed #c9cdc5;padding-top:12px;font-size:12px;color:#667085;word-break:break-all}
+.hash b{font:700 18px "Bricolage Grotesque",sans-serif;color:#C4560F;margin-right:8px}
+textarea{width:100%;height:220px;font:12px/1.4 ui-monospace,monospace;background:var(--cd);color:var(--ink);border:1px solid var(--ln);border-radius:9px;padding:12px}
+body.anon #shell{display:block}body.anon #hd,body.anon .tb{display:none}body.anon main{padding:0;max-width:none}
+.split{display:grid;grid-template-columns:1.05fr 1fr;min-height:100vh}
+.hero{background:linear-gradient(155deg,#0E2A15,#163F20);color:#fff;padding:56px;display:flex;flex-direction:column;justify-content:center;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 92% 4%,rgba(87,190,53,.55),transparent 42%),radial-gradient(circle at 4% 100%,rgba(249,243,183,.14),transparent 38%)}
+.hero>*{position:relative}
+.hero .lg{width:270px;height:auto;margin-bottom:40px;display:block}
+.hero h1{font-size:38px;line-height:1.12;max-width:520px;margin-bottom:22px}
+.hero ul{list-style:none;padding:0;margin:0;display:grid;gap:12px;max-width:460px}
+.hero li{padding-left:28px;position:relative}.hero li::before{content:"";position:absolute;left:0;top:7px;width:14px;height:14px;border-radius:50%;background:var(--ac)}
+.fm{display:flex;align-items:center;justify-content:center;padding:32px}.fcard{width:100%;max-width:400px}.fcard h2{font-size:26px;margin-bottom:6px}
+.spin{width:30px;height:30px;border:3px solid var(--ln);border-top-color:var(--pr);border-radius:50%;margin:30vh auto}
+@keyframes sp{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:no-preference){.spin{animation:sp .8s linear infinite}#ts{transition:opacity .2s}}
+#ts{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:#101828;color:#fff;padding:11px 18px;border-radius:10px;opacity:0;pointer-events:none;max-width:92vw;box-shadow:0 8px 24px rgba(16,24,40,.25);z-index:50}
+#ts.on{opacity:1}
+@media(max-width:860px){
+#shell{display:block}
+#hd{position:fixed;bottom:0;left:0;right:0;top:auto;height:auto;flex-direction:row;padding:6px 6px calc(6px + env(safe-area-inset-bottom,0px));border-right:0;border-top:1px solid rgba(255,255,255,.12);z-index:20}
+.logo,.usr{display:none}
+#hd nav{flex-direction:row;overflow-x:auto;gap:2px}
+#hd nav button{flex-direction:column;gap:3px;padding:7px 10px;font-size:11px;width:auto;min-width:66px;align-items:center}
+#hd nav button.on::before{display:none}
+.tb{padding:10px 16px;background:#0E2A15;border-bottom:0}.tb .g{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.25)}.tb .b{background:var(--ac);color:#1B1006}.tl{display:block}.crumb{display:none}.act{margin-left:auto}.mob{display:inline-flex!important}
+main{padding:20px 16px 100px}.cols{grid-template-columns:1fr}
+.split{grid-template-columns:1fr}.hero{padding:32px 24px}.hero h1{font-size:28px}.hero ul{display:none}.hero .lg{width:170px;margin-bottom:20px}
+.stats{grid-template-columns:1fr 1fr;gap:10px}.stats b{font-size:18px}.stats div{padding:14px 12px 14px 18px}.sheet{padding:24px}#ts{bottom:calc(84px + env(safe-area-inset-bottom,0px))}}
+@media print{body.talao .sheet{max-width:72mm;font-size:11px}body.talao .sheet h3{font-size:18px}body.talao .hash{font-size:9px}#hd,.tb,.no-print,#ts{display:none!important}body{background:#fff}#shell{display:block}main{padding:0;max-width:none}.sheet{border:0;box-shadow:none;max-width:none;padding:0}}
+</style>
+</head>
+<body>
+<div id="shell"><aside class="no-print" id="hd"></aside><div class="mw"><div class="tb no-print" id="tb"></div><main id="app"><div class="spin"></div></main></div></div>
+<div id="ts" role="status"></div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script>
+const LOGO="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAWgAAABZCAMAAAAkak5bAAAASFBMVEUAAAD+/v3///9UujL0bB1ZwzU4jzfw767///////+W1Gdh0SkA/gBxx0hUqlRXtC5YwzUrdjSilCf5pFozmTNYwzT6cAt/fwB5WL7UAAAAGHRSTlMA+gv+/fr8/l+c/xwB/wMXnv/+/hFXDgJkyi62AAAMoElEQVR42u2diXLqOgyGHQeDnYWklOX93/RK8hLvCS1wemfimdMFXDv5+JElWeYwxh6sF20rxHyb2N7e2DRoIC3E7cp22O8GrVn37LwTeTtoRM120p8A3aKmh53J+0Ej6cdO+gOgWzHvSD4CuhW74/Eh0PPu430GtLjuUD4Bum13QX8GNHh4/Y7lE6Bve9DyLtBh20G/q/U31+C3Wz88hrTtmPb2v2lnbFd0Nq7XaZquucZ2p+9FsBmiPJbbntd7SUPFHqttZ/QiPR+PO+i/wHk3Ha9pq5yP131H4AUWep3zcef8GUHvjD4k6N1yfGQlBEHvnH/dhuNfdTm4aX8U3LOXd93AWW8G3Nn9zuxP5of7rtSXgQ4Zu3Z3tN+sGP63Bb35+q6rlAcNmb4esOEvXPNn76LNmWx0k4yv3O2/wMy4uTzF2ZYLeLCpTZqfBEGUgBYoa8bf1Bg+RNjfdydbQNu+/xB0sxV0vMMisAQv8Eo0Ymzfp5Me/HRi3wer7n8GGm5RKrVRUv8Y9JDsgrdCTOfrWTdtGhxmAGwb/PitQV+Hfwaaq42a/xOgW5GABqEvJtgYDZRz2JoTPDNPzPTeuHy8DvTSZbnXTxntp0GDINtE0mHFgdWzlnM3Ypex06y/DxcBqM/bru3FiuZMbTbjfwA0mxPQZiP8fr/fA87NaVx6jVrUQBreAdMmcmBP1VYmm0A3YRe4ZZziE0b7F6DF0UpbzOht3L1F0NiNTj89Qr+OwT9HeoOXZ69MvRK0ikHLTwn8J6BvCWgRGg1sC+eWfuqakyZ9sqQ3gnspaHuzxixb8n8UNLOgj2Kp3e1DRYPhaJAz6wzeln5nhvTlsippbi4sDzpdwLa5d9K/VXfzcuMc2dV6vc8q6OwoELFY0F9O0jcdCIaChidIx0i66cTJSfpEXWoROd6AtIFUfBnmgeguI9D5cBcdaSn1neKT5k9k3JPn58hchfdD8XXQ3/OgazNNgviK9ssz0lOgaFwJYR0EuEwvhB0q2yyIaKeh9SvutLKKjq/ev7vl4gLQ3jXXJMfdX2SmYAvJHMNA0eUu3igZ0CszzRb00XPwKPL2BS06FHDnnI6xdYpuIHS5zDV75gStFe2uDS8Fozt8AjwSvlycB1orRKJ2uddDj8vteOkci1vJ3RyS5sgwND2gj+SZLukoGdD1mc52NWw92xFyRlM8dk2nLYd17QQq/GT96UoZ6sIsvjb4KpX/hHIXFyja6+Rdfuh1qOIcPJwevT8eMwz/WiZ2NzNKAnplpskz0mY5FEIM93ApPKF9HgEuKnk8NeRSg9HohCBZHyigfBI0j2/QS4Z5oGW+hweXF0HzdHIyLcFqkF5FtJ5mR4lvJjuT/4oNvYhsB3gRh0Pk26F8jYbRYrCRlkZh9N18M0FL6DOgC1dffTJ0m1dB8/TxOLXpGYES6exLseUVDWc6u9hQ2w4RUnY+R3dCKZOZxpAF+bYCFC3IVB/o6NzQ949h6DeBLqKsP7tQWAfNeYGQ4stawPNzKD9/UuFcfUUXH9/4Ha2VNIJu86DhCWZzHS2JW6CPhzEiWulL0XbkQVdI6tWtAtq4fDXQZB+Ld48YraOx8r6pMAx0UZzJI21sh3WlY0kzs/RZX8MEiM2IRrpFx6/TAeKN9T3rpz7x9PhyP9YjKCpJ91kBbV4LFap38VOMM7vB/FTEKuPVogx6w0y+32EkDU5HAFrnRzVckLTuC04IuXsCQ8RRRy0YZNLOQeZIOY/ekYGSFPpuKri26NLR6fJXRcVi0NBk6EfzZA4Vv6WDWeI5Ght6BIPwcBiafG0muxoOTtIQtLSJpG2ClMxFo1089PTEaflywtz04XJscSQA/Ugk3QSRoX+H0ppLFVCQoddHPWRweyuK9t/OZg5vABNw1uaQsVGwkVDwNuChcUlnUplUqc4sxYom0Lh/1Y0QE456ITRWmswHGWng3MIb4pg7QsdjRXt3KJd0vfRvMbjSpIeKQSfZEd84udgmeMyfRGW78NIoKjIdazNFHh56HqjJQ07RGjYD2GOnU0y0cnY6uwTRIXBuj/T3U2w6YtA8YLqEicrrJTMugvdoYjpS0Cq9UxZEdEGX/BzRjBlXJbDQ2ZlkTtIgyngxdLlogRsrqGxSMSyMgpw7IQj0RRxRzQL9vJ6tgVZNms1b/CiVv0HfYMpV0LwJFmDb/HCS591mXwSFLoGGl7spzLTk8CaxGA92SL0OhlC7Duz02DHiToaDSLcG9PFoP/RjeNRB+5mCTJ5Nv/VkspgUw+4c6Jpbs6ynuctYBip2id4uqzMtW7Q2Kw1h4eGQ+tFgHgSteyfsBz8wdDlGE6+DoUbQlUPOW0GX7tZ7IfyH66DldtAqiskzFixMpIc6WJmpWXLSrLcbWhnOB1Lw2GF8gohpGUTQIG+UtqAnMGIh6GLukwOgRdDxPoCXjssm/sO//BVon5Diq6BlpAj+POgzm2ZnOXKgKalEjoZ2OnAFHEeCjVIX5EczdqRBRC6Pl4B+opbgx6DVE6ALc/DEV/8F6DNzBpo4pahxNaQwUCefcBXEzSzcZdEP6WQH1uqRJyLWTccfAK1eB1ptAf0wnPW61uZyHQdaDSntrw0ybs6OgjKnI4PfKPcvxNEuh2nA8i9BS55v7OWgizMFYWG70M7ZDpQ0+R7EV+gwBZPRzdjhInlZhkltRxG0+gTo9Z32DaBlAXRgxytbeefB7mQdv76+UJLw/ZDN34F7R5klYXNJ2jiTBQHLsbxQaWb6ny6Gv1N0YTHkhQWzpOhlIwsJHRE20L5kJG1iwRFWwxFUPJL70WEGBDmDoFtXW5ZmlX7j3v0adPRi8ucUvebeybJsvF8eQ7AQCgCdicFdAY125DAvOhpJ09Y4WmgnaIEf3bsaGfJC2VwmYPkBaF55MTl7TtH5mCbcBF+diU1+5R1ZD51+SyTNDGkq6qAfGH5rhatWwk3Dns0zy31Acnwtgb+fC7B/Bboa5q9HIwHo0igyyE2paD8hnslVz5gc6ZfdCBcs5+JRwmPsDHGvWPpA8aIrOHicK6AlC3Nbai2ptB00D1NomcQVj9Ibq6DZ2iiKrfeRS+Gd3jE84q5hKW75PrlyUlRv6xVKMy3ovlqrFqbSvN+VK6DhKpcR+wFok1tOU7GlOWqgs6PEO4ZByjqdiXmuHYpZ2IKDNhcfnmz+v11qZ0w5OhNa0JyqYHh931BG6VoT/3rVG+onNjpK9Id7B26O/C5OGTSrj5JkfbN9vFSS2S40luOYC8TBThtr0XWdV/ZPz6GFhhtVuImTC0KiXFpc8YJVzfGmxQ9Ay3iLKZoi2sraBnptlHSLN+nj76xg8GzK72BRJK45UTfR4YrT94FdGILG8jrFsWwrW8gagpW17efI7m0HHQ7Jq5lSybaZDrY6CtvQZ9kr1JuyrS43AEf6wsCKXLL2o2nsbovev9IxyswGICwbCV9y4V5IQQaLRW6D/gegI0nzWoFRzdWOQFfygF7tR71P/CmOOuYgdX+hp5cz1eybmXo7PJV1MV4KnhkCwFJJRZJmdeOh9cQLnCvpkCro8HZrZQCxaa2CXhmFrfXhvon2UVPI8oWVeCKL2rWLwYwGetCgiUsWdLgeGjdBFYuofgQ6mKNS8JRUbMgq6PIovLgKhX2Sc0Jme5bWRnL1RC5talrrktgz7cai6VC8YDrCEja3Ty1LV/8UaOlvm8YrZPJqqvQNUFB0w8vVd8mRpEIf6iRcbjQ2H+jnaRcklTUImYo43NtgpoOJeOyKE7vSqY6lDNlJKijJbcg35NtzHTKzfevm4MscKlsZ7A0m8+WlipdKe1WuzLrc53a7zQlqV7JExaU2bdoGqVRBjob59WaOdKLCwEZXTs+E5f32Aawxp8JtHqZ8CscpvIdzXbJzcH8O/tQcG0bZ1qe/pahJzfoLqf6CyWYh/DcA04IWKGdba0dns2X1lFLuBMsz53m2ntDNnYpYP5uxMuz6KKU++KGkKOzZnbf3QOuypb7Xz2aMeUuJOuZ9binfdEQ2d1qooqv8SWfv1En+xEkhKfj8HBtG2dRnOJOsZxDp7PbCqQYP3eoZV7nJWHML3P0y9yw8Cf6XP5rnD7Rzn5yi/RL2MMuVPuOATWDOF8ICXpXbBC9Av3/A41OtP58fQ8/Ot/Bwp5jPRvTaCvd9P0GDb8Zc7P8dwI/a4M4cWtBL0dED7PkQvjQ7sF+02QedbLIOw/CAtn8U/e8l3Ztqo1YninbVvmtZ1FsuBBoM9M75bZI+T7OR8/KJP3t7B+nB+dL7f4z6bs9jNpn8/X+qeDNpdqMjbLtn8e42Ieo9GHlh+w++2qpPhIbb9wAAAABJRU5ErkJggg==";
+const SB="https://hlcswsbrgmddrhssontj.supabase.co",KEY="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImhsY3N3c2JyZ21kZHJoc3NvbnRqIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODM1MDA5NjUsImV4cCI6MjA5OTA3Njk2NX0.iMHLAk82kT4UukyjIEyGP2azdlJy0WDHI6hQEmJ2iUw";
+const sb=supabase.createClient(SB,KEY),$=q=>document.querySelector(q);
+const esc=s=>String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const f=n=>new Intl.NumberFormat("pt-PT",{minimumFractionDigits:2,maximumFractionDigits:2,useGrouping:"always"}).format(n)+" Kz";
+const T={FT:"Fatura",FR:"Fatura-Recibo",PP:"Pró-forma",NC:"Nota de crédito"},MS=["Jan","Fev","Mar","Abr","Mai","Jun","Jul","Ago","Set","Out","Nov","Dez"];
+let S={},view="painel",cur=[],sel=null,ftp="FT",fcl=null,fpg="Numerário",cmp=[],ncl=[],busy=false,tt;
+const tabs=[["painel","Painel","home"],["faturar","Faturar","inv"],["docs","Documentos","doc"],["cli","Clientes","usr"],["art","Artigos","box"],["cmp","Compras","cart"],["rel","Relatórios","chart"],["def","Equipa","set"]];
+const adm=()=>S.papel=="admin",sg=d=>d.tipo=="NC"?-1:1;
+const toast=m=>{const t=$("#ts");t.textContent=m;t.className="on";clearTimeout(tt);tt=setTimeout(()=>t.className="",3200)};
+const tot=l=>{let sub=0,iva=0;l.forEach(x=>{sub+=x.q*x.pr;iva+=x.q*x.pr*x.iva/100});return{sub,iva,tot:sub+iva}};
+const ld=()=>{const x=new Date();return x.getFullYear()+"-"+String(x.getMonth()+1).padStart(2,"0")+"-"+String(x.getDate()).padStart(2,"0")};
+const go=v=>{view=v;render()};
+const run=async fn=>{if(busy)return;busy=true;try{await fn()}catch(e){toast(e.message||"Ocorreu um erro.")}busy=false};
+
+async function boot(){
+ const{data:{session}}=await sb.auth.getSession();
+ if(!session){S={};return go("auth")}
+ S.user=session.user;
+ const{data:m,error}=await sb.from("tch_membros").select("papel,tch_empresas(id,nome,nif,endereco,slug,whatsapp,loja_ativa)").eq("user_id",session.user.id).limit(1);
+ if(error)return toast(error.message);
+ if(!m.length)return go("setup");
+ S.emp=m[0].tch_empresas;S.papel=m[0].papel;await load();
+ go(view=="auth"||view=="setup"?"painel":view)}
+async function load(){
+ const e=S.emp.id,q=t=>sb.from(t).select("*").eq("empresa_id",e);
+ const[c,a,d,p,m]=await Promise.all([q("tch_clientes").order("nome"),q("tch_artigos").order("nome"),q("tch_documentos").order("criado",{ascending:false}).limit(1000),q("tch_compras").order("criado",{ascending:false}).limit(100),q("tch_membros")]);
+ S.cli=c.data||[];S.art=a.data||[];S.docs=d.data||[];S.cmp=p.data||[];S.mem=m.data||[];
+ if(!S.cli.find(x=>x.id==fcl))fcl=S.cli[0]&&S.cli[0].id}
+sb.auth.onAuthStateChange(ev=>{if(ev!="TOKEN_REFRESHED")setTimeout(boot,0)});
+
+function render(){
+ document.body.className=S.emp?"":"anon";
+ const on=t=>t==view||(t=="docs"&&(view=="doc"||view=="nc"));
+ $("#hd").innerHTML=!S.emp?"":`<div class="logo"><img src="${LOGO}" alt="Tchitende"></div><nav>${tabs.map(t=>`<button class="${on(t[0])?"on":""}" onclick="go('${t[0]}')">${IC[t[2]]}<span>${t[1]}</span></button>`).join("")}</nav><div class="usr"><b>${esc(S.emp.nome)}</b><small>${esc(S.user.email)}</small><button onclick="sair()">${IC.out}Sair</button></div>`;
+ $("#tb").innerHTML=!S.emp?"":`<div class="tl"><img src="${LOGO}" alt="Tchitende"></div><div class="crumb"><span>${esc(S.emp.nome)}</span><span>/</span><b>${ttl[view]||""}</b></div><div class="act">${view=="faturar"?"":`<button class="b" onclick="go('faturar')">${IC.plus}Nova fatura</button>`}<button class="g mob" onclick="sair()" aria-label="Sair">${IC.out}</button></div>`;
+ $("#app").innerHTML=V[view]();scrollTo(0,0)}
+async function sair(){await sb.auth.signOut()}
+const em=()=>$("#em").value.trim(),pw=()=>$("#pw").value;
+const entrar=()=>run(async()=>{const{error}=await sb.auth.signInWithPassword({email:em(),password:pw()});if(error)toast("Email ou palavra-passe incorretos.")});
+const registar=()=>run(async()=>{if(pw().length<8)return toast("A palavra-passe precisa de pelo menos 8 caracteres.");const{data,error}=await sb.auth.signUp({email:em(),password:pw()});if(error)return toast(error.message);if(!data.session)toast("Conta criada. Confirme o email e depois entre.")});
+const criarEmp=()=>run(async()=>{const{error}=await sb.rpc("tch_criar_empresa",{p_nome:$("#en").value,p_nif:$("#ef").value,p_end:$("#ee").value});if(error)return toast(error.message);await boot()});
+
+function add(id){const p=S.art.find(x=>x.id==id),l=cur.find(x=>x.pid==id),q=(l?l.q:0)+1;
+ if(p.stock!=null&&q>p.stock&&ftp!="PP")return toast("Sem stock suficiente de “"+p.nome+"”.");
+ if(l)l.q=q;else cur.push({pid:id,nome:p.nome,q:1,pr:+p.preco,iva:+p.iva});render()}
+function qty(i,d){cur[i].q+=d;if(cur[i].q<=0)cur.splice(i,1);render()}
+const emit=()=>run(async()=>{
+ if(!cur.length)return toast("Adicione pelo menos um artigo.");
+ const{data,error}=await sb.rpc("tch_emitir",{p_empresa:S.emp.id,p_tipo:ftp,p_cliente:fcl,p_linhas:cur,p_pag:ftp=="FR"?fpg:null});
+ if(error)return toast(error.message);
+ cur=[];await load();sel=data.id;go("doc")});
+function startNC(){const d=S.docs.find(x=>x.id==sel);ncl=d.linhas.map(l=>({...l,max:l.q}));go("nc")}
+const emitNC=()=>run(async()=>{
+ const d=S.docs.find(x=>x.id==sel),ls=ncl.filter(l=>l.q>0).map(({max,...r})=>r);
+ if(!ls.length)return toast("Indique pelo menos uma quantidade a creditar.");
+ const{data,error}=await sb.rpc("tch_emitir",{p_empresa:S.emp.id,p_tipo:"NC",p_cliente:d.cliente.id,p_linhas:ls,p_ref:d.id,p_motivo:$("#mt").value});
+ if(error)return toast(error.message);
+ await load();sel=data.id;go("doc")});
+const addCli=()=>run(async()=>{const n=$("#cn").value.trim();if(!n)return toast("Indique o nome do cliente.");
+ const{error}=await sb.from("tch_clientes").insert({empresa_id:S.emp.id,nome:n,nif:$("#cf").value.trim()||"999999999",tel:$("#ct").value.trim()});if(error)return toast(error.message);await load();render()});
+const delRow=(t,id)=>run(async()=>{const{error}=await sb.from(t).delete().eq("id",id);if(error)return toast("Não foi possível remover.");await load();render()});
+const addArt=()=>run(async()=>{const n=$("#pn").value.trim(),p=parseFloat($("#pp").value),s=$("#ps").value.trim();if(!n||isNaN(p))return toast("Indique o nome e o preço (sem IVA).");
+ const{error}=await sb.from("tch_artigos").insert({empresa_id:S.emp.id,nome:n,preco:p,iva:+$("#pi").value,stock:s===""?null:+s});if(error)return toast(error.message);await load();render()});
+function addCmp(){const a=S.art.find(x=>x.id==$("#ca").value),q=+$("#cq").value,c=+$("#cc").value;if(!a||q<=0)return toast("Escolha o artigo e a quantidade.");cmp.push({pid:a.id,nome:a.nome,q,custo:c||0});render()}
+const regCmp=()=>run(async()=>{const{error}=await sb.rpc("tch_registar_compra",{p_empresa:S.emp.id,p_fornecedor:$("#cfo").value,p_linhas:cmp});if(error)return toast(error.message);cmp=[];await load();toast("Compra registada e stock atualizado.");render()});
+const addMem=()=>run(async()=>{const{error}=await sb.rpc("tch_adicionar_membro",{p_empresa:S.emp.id,p_email:$("#me").value,p_papel:$("#mp").value});if(error)return toast(error.message);await load();render()});
+const saveEmp=()=>run(async()=>{const o={nome:$("#en").value.trim(),nif:$("#ef").value.trim(),endereco:$("#ee").value.trim()};const{error}=await sb.from("tch_empresas").update(o).eq("id",S.emp.id);if(error)return toast(error.message);Object.assign(S.emp,o);toast("Dados guardados.");render()});
+function saft(){const r=S.docs.filter(d=>d.tipo!="PP");
+ $("#sx").value=`<?xml version="1.0" encoding="UTF-8"?>\n<AuditFile>\n <Header><CompanyID>${esc(S.emp.nif)}</CompanyID><CompanyName>${esc(S.emp.nome)}</CompanyName><FiscalYear>${new Date().getFullYear()}</FiscalYear></Header>\n <SourceDocuments><SalesInvoices><NumberOfEntries>${r.length}</NumberOfEntries><TotalNet>${r.reduce((s,d)=>s+sg(d)*d.subtotal,0).toFixed(2)}</TotalNet>\n${r.map(d=>`  <Invoice><InvoiceNo>${d.no}</InvoiceNo><InvoiceType>${d.tipo}</InvoiceType><InvoiceDate>${d.data}</InvoiceDate><Hash>${d.hash}</Hash>${d.ref_id?`<Reference>${esc((S.docs.find(x=>x.id==d.ref_id)||{}).no||"")}</Reference>`:""}<CustomerTaxID>${esc(d.cliente.nif)}</CustomerTaxID>${d.linhas.map((l,i)=>`<Line><LineNumber>${i+1}</LineNumber><ProductDescription>${esc(l.nome)}</ProductDescription><Quantity>${l.q}</Quantity><UnitPrice>${l.pr}</UnitPrice><TaxPercentage>${l.iva}</TaxPercentage></Line>`).join("")}<DocumentTotals><TaxPayable>${d.iva}</TaxPayable><NetTotal>${d.subtotal}</NetTotal><GrossTotal>${d.total}</GrossTotal></DocumentTotals></Invoice>`).join("\n")}\n </SalesInvoices></SourceDocuments>\n</AuditFile>`}
+async function cp(){try{await navigator.clipboard.writeText($("#sx").value);toast("XML copiado.")}catch(e){$("#sx").select();toast("Selecione e copie o texto.")}}
+const wa=d=>"https://wa.me/"+(d.cliente.tel||"").replace(/\D/g,"")+"?text="+encodeURIComponent(d.no+" — total "+f(d.total));
+const rm=(t,id)=>adm()?`<button class="g" onclick="delRow('${t}','${id}')">Remover</button>`:"";
+
+const ic=p=>`<svg viewBox="0 0 24 24" aria-hidden="true">${p}</svg>`;
+const IC={home:ic('<path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/>'),inv:ic('<path d="M6 2h12v20l-3-2-3 2-3-2-3 2z"/><path d="M9 8h6M9 12h6"/>'),doc:ic('<path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/>'),usr:ic('<circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.5 3-6 6.5-6s6.5 2.5 6.5 6"/><path d="M16 4.5a3.5 3.5 0 0 1 0 7M18 14.5c2 .7 3.5 2.6 3.5 5.5"/>'),box:ic('<path d="M3 7.5L12 3l9 4.5v9L12 21l-9-4.5z"/><path d="M3 7.5L12 12l9-4.5M12 12v9"/>'),cart:ic('<circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M2 3h3l2.5 12h11l2-8H6"/>'),set:ic('<path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/>'),out:ic('<path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9"/>'),plus:ic('<path d="M12 5v14M5 12h14"/>'),chart:ic('<path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/>')};
+const k=n=>n>=1e6?(n/1e6).toFixed(1)+"M":n>=1e3?Math.round(n/1e3)+"k":String(Math.round(n));
+const ttl={painel:"Painel",faturar:"Novo documento",docs:"Documentos",doc:"Documento",nc:"Nota de crédito",cli:"Clientes",art:"Artigos",cmp:"Compras",rel:"Relatórios",def:"Equipa"};
+const HERO=`<div class="hero"><img class="lg" src="${LOGO}" alt="Tchitende"><h1>Faturação simples e organizada para o seu negócio.</h1><ul><li>Faturas, faturas-recibo, pró-formas e notas de crédito</li><li>Stock, compras e clientes num só lugar</li><li>Equipa com permissões e dados seguros na nuvem</li></ul></div>`;
+let rper="mes";
+const togArt=(id,v)=>run(async()=>{const{error}=await sb.from("tch_artigos").update({publico:v}).eq("id",id);if(error)return toast(error.message);await load()});
+const talao=()=>{document.body.classList.add("talao");print();document.body.classList.remove("talao")};
+const csv=async()=>{const t=[["Número","Tipo","Data","Cliente","NIF","Subtotal","IVA","Total"],...S.docs.filter(d=>d.tipo!="PP").map(d=>[d.no,d.tipo,d.data,d.cliente.nome,d.cliente.nif,d.subtotal,d.iva,d.total])].map(x=>x.join(";")).join("\n");try{await navigator.clipboard.writeText(t);toast("CSV copiado. Cole numa folha de cálculo.")}catch(e){toast("Não foi possível copiar.")}};
+const lojaPanel=()=>{const e=S.emp,ro=adm()?"":"disabled",u=e.slug?location.origin+"/loja?e="+e.slug:"";
+ return `<section class="panel" style="margin-top:20px"><h3>Loja online</h3><p class="mut" style="margin-top:0">Publique artigos numa página para os seus clientes encomendarem por WhatsApp ou gerarem uma pró-forma. Escolha os artigos no separador Artigos, na coluna “Na loja”.</p><div class="fr"><label>Endereço da loja (letras, números e hífen)<input id="ls" value="${esc(e.slug||"")}" placeholder="a-minha-loja" ${ro}></label><label>WhatsApp (com indicativo)<input id="lw" value="${esc(e.whatsapp||"")}" placeholder="244923000000" inputmode="tel" ${ro}></label><label style="display:flex;gap:8px;align-items:center;margin:0"><input id="la" type="checkbox" style="width:auto" ${e.loja_ativa?"checked":""} ${ro}>Loja ativa</label></div>${adm()?`<button class="b" onclick="saveLoja()">Guardar loja</button>`:""}${u&&e.loja_ativa?` <a class="g" href="${u}" target="_blank" rel="noopener">Abrir a loja</a><p class="mut" style="margin-bottom:0;word-break:break-all">${u}</p>`:""}</section>`};
+const saveLoja=()=>run(async()=>{const s=$("#ls").value.trim().toLowerCase(),o={slug:s||null,whatsapp:$("#lw").value.replace(/\D/g,""),loja_ativa:$("#la").checked};
+ if(o.loja_ativa&&!s)return toast("Escolha um endereço para a loja.");
+ if(s&&!/^[a-z0-9][a-z0-9-]{2,39}$/.test(s))return toast("O endereço deve ter 3 a 40 letras minúsculas, números ou hífen.");
+ const{error}=await sb.from("tch_empresas").update(o).eq("id",S.emp.id);if(error)return toast(/duplicate|unique|23505/i.test((error.code||"")+error.message)?"Esse endereço já está em uso.":error.message);Object.assign(S.emp,o);toast("Loja guardada.");render()});
+const V={
+auth(){return `<div class="split">${HERO}<div class="fm"><div class="fcard"><h2>Bem-vindo</h2><p class="mut" style="margin-top:0">Entre na sua conta ou crie uma nova.</p><label>Email<input id="em" type="email" autocomplete="email"></label><label>Palavra-passe<input id="pw" type="password" autocomplete="current-password"></label><button class="b" style="width:100%" onclick="entrar()">Entrar</button><button class="g" style="width:100%;margin-top:10px" onclick="registar()">Criar conta</button><p class="mut" style="font-size:13px;margin-top:14px">A palavra-passe deve ter pelo menos 8 caracteres.</p></div></div></div>`},
+setup(){return `<div class="split">${HERO}<div class="fm"><div class="fcard"><h2>A sua empresa</h2><p class="mut" style="margin-top:0">Estes dados aparecem nas suas faturas. Pode alterá-los depois.</p><label>Nome da empresa<input id="en"></label><label>NIF<input id="ef" inputmode="numeric"></label><label>Morada<input id="ee"></label><button class="b" style="width:100%" onclick="criarEmp()">Criar empresa</button></div></div></div>`},
+painel(){
+ const real=S.docs.filter(d=>d.tipo!="PP"),now=new Date(),hj=ld(),ym=hj.slice(0,7),sum=a=>a.reduce((s,d)=>s+sg(d)*d.total,0);
+ const ms=[];for(let i=5;i>=0;i--){const x=new Date(now.getFullYear(),now.getMonth()-i,1),kk=x.getFullYear()+"-"+String(x.getMonth()+1).padStart(2,"0");ms.push([MS[x.getMonth()],Math.max(0,sum(real.filter(d=>d.data.startsWith(kk))))])}
+ const mx=Math.max(...ms.map(m=>m[1]),1),m={};real.filter(d=>d.tipo!="NC").forEach(d=>d.linhas.forEach(l=>m[l.nome]=(m[l.nome]||0)+l.q));
+ const top=Object.entries(m).sort((a,b)=>b[1]-a[1]).slice(0,5),tm=top.length?top[0][1]:1,low=S.art.filter(p=>p.stock!=null&&p.stock<=10);
+ return `<div class="ph"><h1>Painel</h1><p class="mut">Resumo da faturação de ${esc(S.emp.nome)}</p></div>
+ <div class="stats"><div><span>Faturação total</span><b>${f(sum(real))}</b></div><div><span>Este mês</span><b>${f(sum(real.filter(d=>d.data.startsWith(ym))))}</b></div><div><span>Hoje</span><b>${f(sum(real.filter(d=>d.data==hj)))}</b></div><div><span>IVA liquidado</span><b>${f(real.reduce((s,d)=>s+sg(d)*d.iva,0))}</b></div></div>
+ ${S.docs.length?"":`<div class="panel empty" style="margin-bottom:20px"><h2>Ainda não emitiu nenhum documento</h2><p class="mut">${S.art.length?"Escolha os artigos e emita a primeira fatura.":"Comece por registar os seus artigos."}</p><button class="b" onclick="go('${S.art.length?"faturar":"art"}')">${S.art.length?"Emitir primeira fatura":"Registar artigos"}</button></div>`}
+ <div class="cols"><section class="panel"><div class="ch"><h2>Faturação dos últimos 6 meses</h2></div><div class="bars">${ms.map(x=>`<div class="c"><span class="bv">${x[1]?k(x[1]):""}</span><div class="bar" style="height:${x[1]/mx*78}%" title="${f(x[1])}"></div>${x[0]}</div>`).join("")}</div></section>
+ <section class="panel"><div class="ch"><h2>Mais vendidos</h2></div>${top.length?top.map(t=>`<div class="pg"><div class="pgt"><span>${esc(t[0])}</span><b>${t[1]} un.</b></div><div class="pgb"><i style="width:${t[1]/tm*100}%"></i></div></div>`).join(""):'<p class="mut">Sem vendas registadas.</p>'}${low.length?`<h2 style="margin-top:22px">Stock baixo</h2>${low.map(p=>`<div class="sum"><span>${esc(p.nome)}</span><b style="color:var(--act)">${p.stock}</b></div>`).join("")}`:""}</section></div>
+ ${S.docs.length?`<section class="panel" style="margin-top:20px;overflow-x:auto"><div class="ch"><h2>Documentos recentes</h2><button class="g" onclick="go('docs')">Ver todos</button></div><table><tr><th>Número</th><th>Cliente</th><th>Data</th><th class="n">Total</th></tr>${S.docs.slice(0,6).map(d=>`<tr class="k" onclick="sel='${d.id}';go('doc')"><td><b>${d.no}</b> <span class="tag ${d.tipo}">${T[d.tipo]}</span></td><td>${esc(d.cliente.nome)}</td><td>${d.data}</td><td class="n">${d.tipo=="NC"?"−":""}${f(d.total)}</td></tr>`).join("")}</table></section>`:""}`},
+rel(){
+ const now=new Date(),y=now.getFullYear(),mo=now.getMonth(),P=n=>String(n).padStart(2,"0");
+ const ym=y+"-"+P(mo+1),pm=new Date(y,mo-1,1),py=pm.getFullYear()+"-"+P(pm.getMonth()+1);
+ const ok=d=>rper=="mes"?d.data.startsWith(ym):rper=="ant"?d.data.startsWith(py):rper=="ano"?d.data.startsWith(String(y)):true;
+ const L=S.docs.filter(d=>d.tipo!="PP"&&ok(d)),cl={},ar={},iv={},T2=o=>Object.entries(o).sort((a,b)=>b[1].t-a[1].t),vz='<tr><td colspan="3" class="mut">Sem dados no período.</td></tr>';
+ L.forEach(d=>{const s=sg(d),c=cl[d.cliente.nome]=cl[d.cliente.nome]||{n:0,t:0};c.n++;c.t+=s*d.total;
+  d.linhas.forEach(l=>{const a=ar[l.nome]=ar[l.nome]||{q:0,t:0};a.q+=s*l.q;a.t+=s*l.q*l.pr;const x=iv[l.iva]=iv[l.iva]||{b:0,i:0};x.b+=s*l.q*l.pr;x.i+=s*l.q*l.pr*l.iva/100})});
+ return `<div class="ph"><h1>Relatórios</h1><p class="mut">Vendas líquidas: faturas e faturas-recibo menos notas de crédito.</p></div>
+ <div class="bar2 no-print"><select style="width:auto" onchange="rper=this.value;render()" aria-label="Período">${[["mes","Este mês"],["ant","Mês anterior"],["ano","Este ano"],["tudo","Tudo"]].map(o=>`<option value="${o[0]}" ${o[0]==rper?"selected":""}>${o[1]}</option>`).join("")}</select><button class="g" onclick="csv()">Copiar CSV</button><button class="g" onclick="print()">Imprimir</button></div>
+ <div class="stats"><div><span>Vendas líquidas</span><b>${f(L.reduce((s,d)=>s+sg(d)*d.total,0))}</b></div><div><span>IVA</span><b>${f(L.reduce((s,d)=>s+sg(d)*d.iva,0))}</b></div><div><span>Documentos</span><b>${L.length}</b></div></div>
+ <div class="cols"><section class="panel" style="overflow-x:auto"><h2>Por cliente</h2><table><tr><th>Cliente</th><th class="n">Docs</th><th class="n">Total</th></tr>${T2(cl).map(([k,v])=>`<tr><td>${esc(k)}</td><td class="n">${v.n}</td><td class="n">${f(v.t)}</td></tr>`).join("")||vz}</table></section>
+ <section class="panel" style="overflow-x:auto"><h2>Por artigo</h2><table><tr><th>Artigo</th><th class="n">Qtd</th><th class="n">Valor s/ IVA</th></tr>${T2(ar).map(([k,v])=>`<tr><td>${esc(k)}</td><td class="n">${v.q}</td><td class="n">${f(v.t)}</td></tr>`).join("")||vz}</table></section></div>
+ <section class="panel" style="margin-top:20px;overflow-x:auto"><h2>Mapa de IVA</h2><table><tr><th>Taxa</th><th class="n">Incidência</th><th class="n">IVA</th></tr>${Object.keys(iv).sort((a,b)=>b-a).map(k=>`<tr><td>${k==0?"Isento":k+"%"}</td><td class="n">${f(iv[k].b)}</td><td class="n">${f(iv[k].i)}</td></tr>`).join("")||vz}</table></section>`},
+faturar(){
+ const t=tot(cur);
+ return `<div class="cols"><section><h2>Artigos</h2><div class="chips">${S.art.map(p=>`<button class="chip" onclick="add('${p.id}')">${esc(p.nome)}<b>${f(p.preco)}</b><small>${p.stock==null?"Serviço":p.stock+" em stock"}${+p.iva?"":" · isento"}</small></button>`).join("")||'<p class="mut">Registe artigos no separador Artigos.</p>'}</div></section>
+ <section class="panel"><h2>Novo documento</h2>
+ <div class="fr"><label>Tipo<select onchange="ftp=this.value">${["FT","FR","PP"].map(k=>`<option value="${k}" ${k==ftp?"selected":""}>${T[k]}</option>`).join("")}</select></label>
+ <label>Cliente<select onchange="fcl=this.value">${S.cli.map(c=>`<option value="${c.id}" ${c.id==fcl?"selected":""}>${esc(c.nome)}</option>`).join("")}</select></label>
+ <label>Pagamento (Fatura-Recibo)<select onchange="fpg=this.value">${["Numerário","TPA / Multicaixa","Transferência"].map(p=>`<option ${p==fpg?"selected":""}>${p}</option>`).join("")}</select></label></div>
+ ${cur.length?cur.map((l,i)=>`<div class="ln"><span>${esc(l.nome)}<br><small class="mut">${f(l.pr)} · IVA ${l.iva}%</small></span><span><button class="s" onclick="qty(${i},-1)" aria-label="Menos">−</button> ${l.q} <button class="s" onclick="qty(${i},1)" aria-label="Mais">+</button></span><span class="n">${f(l.q*l.pr*(1+l.iva/100))}</span></div>`).join(""):'<p class="mut">Toque num artigo para o adicionar.</p>'}
+ <div class="sum"><span>Subtotal</span><span>${f(t.sub)}</span></div><div class="sum"><span>IVA</span><span>${f(t.iva)}</span></div><div class="sum t"><span>Total</span><span>${f(t.tot)}</span></div>
+ <button class="b" style="width:100%;margin-top:14px" onclick="emit()">Emitir documento</button></section></div>`},
+docs(){
+ return `<h2>Documentos</h2>${S.docs.length?`<div class="panel" style="overflow-x:auto"><table><tr><th>Número</th><th>Data</th><th>Cliente</th><th class="n">Total</th></tr>${S.docs.map(d=>`<tr class="k" onclick="sel='${d.id}';go('doc')"><td><b>${d.no}</b><br><span class="tag ${d.tipo}">${T[d.tipo]}</span></td><td>${d.data}</td><td>${esc(d.cliente.nome)}</td><td class="n">${d.tipo=="NC"?"−":""}${f(d.total)}</td></tr>`).join("")}</table></div>`:'<p class="mut">Nenhum documento emitido.</p>'}`},
+doc(){
+ const d=S.docs.find(x=>x.id==sel);if(!d)return"<p>Documento não encontrado.</p>";
+ const g={},rf=d.ref_id&&S.docs.find(x=>x.id==d.ref_id),ncs=S.docs.filter(x=>x.ref_id==d.id);
+ d.linhas.forEach(l=>{g[l.iva]=g[l.iva]||{b:0,i:0};g[l.iva].b+=l.q*l.pr;g[l.iva].i+=l.q*l.pr*l.iva/100});
+ return `<div class="bar2 no-print"><button class="g" onclick="go('docs')">Voltar</button><button class="b" onclick="print()">Imprimir / PDF</button><button class="g" onclick="talao()">Talão 80 mm</button>${d.cliente.tel?`<a class="g" href="${wa(d)}" target="_blank" rel="noopener">Enviar por WhatsApp</a>`:""}${d.tipo=="FT"||d.tipo=="FR"?`<button class="g" onclick="startNC()">Emitir nota de crédito</button>`:""}</div>
+ <article class="sheet"><div class="hd"><div><b>${esc(S.emp.nome)}</b><br><small>NIF ${esc(S.emp.nif)}<br>${esc(S.emp.endereco)}</small></div><div style="text-align:right"><h3>${T[d.tipo]}</h3><b>${d.no}</b><br><small>${d.data}</small></div></div>
+ <p><small>Cliente</small><br><b>${esc(d.cliente.nome)}</b> · NIF ${esc(d.cliente.nif)}</p>
+ ${rf?`<p><small>Referente a ${rf.no}. Motivo: ${esc(d.motivo)}</small></p>`:""}
+ <table><tr><th>Descrição</th><th class="n">Qtd</th><th class="n">Preço</th><th class="n">IVA</th><th class="n">Total</th></tr>${d.linhas.map(l=>`<tr><td>${esc(l.nome)}</td><td class="n">${l.q}</td><td class="n">${f(l.pr)}</td><td class="n">${l.iva}%</td><td class="n">${f(l.q*l.pr)}</td></tr>`).join("")}</table>
+ <div style="display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;margin-top:16px"><div><small>Resumo de IVA</small>${Object.keys(g).map(k=>`<div style="font-size:13px">${k==0?"Isento":k+"%"}: incidência ${f(g[k].b)} · imposto ${f(g[k].i)}</div>`).join("")}${d.pagamento?`<div style="font-size:13px;margin-top:6px">Pago por: ${esc(d.pagamento)}</div>`:""}${ncs.length?`<div style="font-size:13px;margin-top:6px">Notas de crédito: ${ncs.map(x=>x.no).join(", ")}</div>`:""}</div>
+ <div style="min-width:220px"><div class="sum"><span>Subtotal</span><span>${f(d.subtotal)}</span></div><div class="sum"><span>IVA</span><span>${f(d.iva)}</span></div><div class="sum t"><span>Total</span><span>${f(d.total)}</span></div></div></div>
+ <div class="hash"><b>${d.hash.slice(0,4).toUpperCase()}</b>Documento de demonstração, sem validade fiscal.<br>${d.hash}</div></article>`},
+nc(){
+ const d=S.docs.find(x=>x.id==sel);
+ return `<h2>Nota de crédito sobre ${d.no}</h2><div class="panel"><label>Motivo<input id="mt" placeholder="Ex.: devolução de mercadoria"></label>
+ ${ncl.map((l,i)=>`<div class="ln"><span>${esc(l.nome)}<br><small class="mut">Faturado: ${l.max} · ${f(l.pr)}</small></span><span><input type="number" min="0" max="${l.max}" step="any" value="${l.q}" style="width:90px" onchange="ncl[${i}].q=Math.min(Math.max(+this.value,0),ncl[${i}].max)" aria-label="Quantidade a creditar"></span><span></span></div>`).join("")}
+ <div class="bar2" style="margin:14px 0 0"><button class="b" onclick="emitNC()">Emitir nota de crédito</button><button class="g" onclick="go('doc')">Cancelar</button></div></div>`},
+cli(){
+ return `<h2>Clientes</h2><div class="panel"><div class="fr"><label>Nome<input id="cn"></label><label>NIF<input id="cf" inputmode="numeric"></label><label>Telefone / WhatsApp<input id="ct" inputmode="tel" placeholder="244923000000"></label><button class="b" onclick="addCli()">Guardar cliente</button></div>
+ <table><tr><th>Nome</th><th>NIF</th><th>Telefone</th><th></th></tr>${S.cli.map(c=>`<tr><td>${esc(c.nome)}</td><td>${esc(c.nif)}</td><td>${esc(c.tel)}</td><td class="n">${c.nif=="999999999"?"":rm("tch_clientes",c.id)}</td></tr>`).join("")}</table></div>`},
+art(){
+ return `<h2>Artigos e stock</h2><div class="panel"><div class="fr"><label>Nome<input id="pn"></label><label>Preço sem IVA (Kz)<input id="pp" type="number" min="0" step="any"></label><label>IVA<select id="pi"><option value="14">14%</option><option value="7">7%</option><option value="0">Isento</option></select></label><label>Stock (vazio = serviço)<input id="ps" type="number" min="0"></label><button class="b" onclick="addArt()">Guardar artigo</button></div>
+ <div style="overflow-x:auto"><table><tr><th>Artigo</th><th class="n">Preço</th><th class="n">IVA</th><th class="n">Stock</th><th class="n">Na loja</th><th></th></tr>${S.art.map(p=>`<tr><td>${esc(p.nome)}</td><td class="n">${f(p.preco)}</td><td class="n">${+p.iva}%</td><td class="n">${p.stock==null?"Serviço":p.stock}</td><td class="n"><input type="checkbox" style="width:auto" ${p.publico?"checked":""} onchange="togArt('${p.id}',this.checked)" aria-label="Mostrar na loja"></td><td class="n">${rm("tch_artigos",p.id)}</td></tr>`).join("")}</table></div></div>`},
+cmp(){
+ const st=S.art.filter(a=>a.stock!=null);
+ return `<h2>Compras</h2><div class="cols"><section class="panel"><label>Fornecedor<input id="cfo"></label><div class="fr"><label>Artigo<select id="ca">${st.map(a=>`<option value="${a.id}">${esc(a.nome)}</option>`).join("")}</select></label><label>Quantidade<input id="cq" type="number" min="0" step="any" value="1"></label><label>Custo unitário (Kz)<input id="cc" type="number" min="0" step="any"></label><button class="g" onclick="addCmp()">Adicionar</button></div>
+ ${cmp.length?cmp.map((l,i)=>`<div class="sum"><span>${esc(l.nome)} × ${l.q}</span><span>${f(l.q*l.custo)}</span></div>`).join(""):'<p class="mut">Só os artigos com stock aparecem aqui.</p>'}
+ <button class="b" style="margin-top:12px" onclick="regCmp()">Registar compra</button></section>
+ <section class="panel"><h2>Histórico</h2>${S.cmp.length?S.cmp.map(c=>`<div class="sum"><span>${esc(c.fornecedor)}<br><small class="mut">${c.criado.slice(0,10)}</small></span><b>${f(c.total)}</b></div>`).join(""):'<p class="mut">Sem compras registadas.</p>'}</section></div>`},
+def(){
+ const ro=adm()?"":"disabled";
+ return `<h2>Equipa e definições</h2><div class="cols"><section class="panel"><h3 style="margin:0 0 8px">Empresa</h3><label>Nome<input id="en" value="${esc(S.emp.nome)}" ${ro}></label><label>NIF<input id="ef" value="${esc(S.emp.nif)}" ${ro}></label><label>Morada<input id="ee" value="${esc(S.emp.endereco)}" ${ro}></label>${adm()?`<button class="b" onclick="saveEmp()">Guardar</button>`:'<p class="mut">Só administradores podem alterar.</p>'}
+ <h3 style="margin:22px 0 8px">Utilizadores</h3>${S.mem.map(m=>`<div class="sum"><span>${esc(m.email)}</span><span class="mut">${m.papel=="admin"?"Administrador":"Operador"}</span></div>`).join("")}
+ ${adm()?`<div class="fr" style="margin-top:12px"><label>Email (já registado)<input id="me" type="email"></label><label>Papel<select id="mp"><option value="operador">Operador</option><option value="admin">Administrador</option></select></label><button class="g" onclick="addMem()">Adicionar</button></div>`:""}</section>
+ <section class="panel"><h3 style="margin:0 0 8px">Exportação SAF-T (simplificada)</h3><p class="mut" style="margin-top:0">Gera uma estrutura XML com os documentos emitidos. Não substitui o ficheiro SAF-T (AO) validado pela AGT.</p><button class="b" onclick="saft()">Gerar XML</button> <button class="g" onclick="cp()">Copiar</button><textarea id="sx" style="margin-top:10px" aria-label="XML SAF-T"></textarea></section></div>${lojaPanel()}`}
+};
+boot();
+</script>
+</body>
+</html>

@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Loja online</title>
+<meta name="theme-color" content="#0E2A15">
+<link rel="icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAMAAABiM0N1AAAAPFBMVEUAAABUuTL0bB1ZxDU4jzfw7q2Z1Gn8+8Nezi1yyEo7oTtYwjRUqlQA/gFYxDT5qF5ZtS+glCf8bwkHfAcceXxBAAAAFHRSTlMA/v35/f7//hr/IZkDAV/+E/4MAku2++8AAASlSURBVHjarViLdqM6DJQR5g2B5P//9c5IdsCQ9jab6KSb7elhLI1GDyMi0mkIOi6ryCwfWacaFLZ8ikQgmOq4foaUgBifyFeAAqKbvgOk3Xc8YnDTd4B0/Y5HAUDdd4A+oXvVg/070CzdMu7WPYZHYZ/WzT/ZMAzdal8v7V00qV+bvMHa42eY94BkqOsvAM2P33Dq4c95w4G/OvSdwOq/J+17Dv2K4933fr/bv+mB++sS+SUyCKN87P4TjGnof+M6uXK/vwZaQ2H1rnVYxccqmNxglWHhl5/6UdlIDpFUbnKLsW3bGOPNf3/dRg6NDa1NJjOjRxznFokRHYxQr7voGgqgZ/+/iwdVOUxDIxigAtxery6ZRxpCGrgp4c/ADKdP5/TR4ns1JToZSyBIxxlNcQGnMQyANX1o6FQFCs41iOQ4UO0RYkhO98wO4KLhYM+IUUJsd6Tl0tEWB5Lk0ijDAchxJMIbPI/IiEgkSqMQZ2cL0gFIp3kHokOIqo2MrYm9AjU60lkFz/xLjm29PwVEhpomNG06hTwFVwLUOZapmxLb9R7bIbI2KqBa+0tj6WuSqKrtMgULkvBzpLptQjSnGu0hx55hqhNGEcyn2LzKauJs1cEYGR7icy34aZSBBTUkJFGpy4F1kGzcXToBMWfaM/VJkpGoCj3FFroZTw1gyS7x+wgULWkBvhiOgiAFRwry8VVtYe4WWbrlUeTthUvRZYTjSY+CIFDWNpRTb61Agm3EXZE3V/cFCFCgx8pNDUAIokoFVFudqiHxnVfkmkV7AXKwXvk8tIQDHUiAU4f6sHtmlwJdOnPEdd4aSKQWIEkcSmFCAMRhaDvnQ3YpFElLlaaCxGsjDI/Z90pCaJsrZpfT9FRAVdrNJKjONRLVqJVeb90AQFou+t3zGrGdgegRGZboVWY6QoRKjd5yUS0ZZ3neIoKUSCAiSGuNTdmKekTJGqGikD7MLDoX1hSXhUUjkZfYkKxek4aEEkA/EbViC/V+Y1gdJ5Ua59oRyPpRExMpSB5Ih7b5v0yRr+fHPRujlZ/SJWHZ0tXeZMgk0kMOgco7vTrdjynhMDDClIpMCqAErT2SdIYZk0M+VMcld+xENJqknjVwcy2xkfALDmqf+j88Qc2iaC1n2SG4k1ubnPnGw+wAjYakcOLAoUNp5KamxrX4eLuKyaBC7tfe+zcrjUfR0zxnnkytz0B59jep4qIvAFKM23Uv+9RFLP8nWbJ3t+3Tm4iy32TT8moUnvPaPxZifSpeW2yS3QBj2RovAySEsKeu5mCSSx9IqxZQCONyfhyAit0o4bCChGo5Q5mZ4K63Vq+wA5DNtZy/IoHbxore9rcN5VKDa5+WbtkM4EDhGVuVC8pOlCqFtbxcIpe8P+5A/PHuogWDm7fW7voepeOUXM2tcQzPTYl6WHnGGPRsY/fjtZZde10lL4E2J5HdbjZ/D2AyLjz5x4vXbNN7yGtJbUR3M1rwkKnsunV9Torfr21z3t1qy1heWeZpmHY+pj9d33xO2uf8lmSmvXHjWhKQ7bYfXNxt4jpB8tEboJltRUN4rbc3zdT50ZutHB2Evsi77x/+A+S3M1H2bqv5AAAAAElFTkSuQmCC">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<style>
+:root{--bg:#F5F7F4;--cd:#fff;--ink:#101828;--mut:#667085;--ln:#E4E8E2;--pr:#2E7B35;--prs:#EBF4EA;--ac:#F4711F;--act:#C4560F;--dk:#0E2A15}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0D1210;--cd:#151B17;--ink:#ECEFEC;--mut:#98A29B;--ln:#26302A;--pr:#57BE35;--prs:#18281B;--act:#FF8A4A;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0D1210;--cd:#151B17;--ink:#ECEFEC;--mut:#98A29B;--ln:#26302A;--pr:#57BE35;--prs:#18281B;--act:#FF8A4A;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 "IBM Plex Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased;padding-top:env(safe-area-inset-top,0px)}
+h1,h2,h3{font-family:"Bricolage Grotesque","IBM Plex Sans",system-ui,sans-serif;letter-spacing:-.01em;margin:0}
+.w{max-width:1120px;margin:0 auto;padding:0 20px}.mut{color:var(--mut)}.n{text-align:right;font-variant-numeric:tabular-nums}
+header{background:linear-gradient(160deg,var(--dk),#163F20);color:#fff;padding:26px 0}
+header .w{display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+header h1{font-size:28px;font-weight:800}header p{margin:2px 0 0;color:rgba(255,255,255,.75);font-size:14px}
+.demo{background:#F9F3B7;color:#15181B;text-align:center;font-size:13px;padding:6px 14px}
+button,.btn{font:inherit;cursor:pointer;border-radius:10px}
+.b{background:var(--pr);color:#fff;border:0;padding:11px 18px;font-weight:600;display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none}
+.b:hover{filter:brightness(.92)}.b.wa{background:#25D366;color:#073B1B}.b.g{background:var(--cd);color:var(--ink);border:1px solid var(--ln)}
+.b[disabled]{opacity:.5;cursor:not-allowed}
+:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
+main.w{padding:26px 20px 90px}.lay{display:grid;grid-template-columns:minmax(0,1fr) 380px;gap:24px;align-items:start}
+.sr{width:100%;padding:12px 14px;border:1px solid var(--ln);border-radius:11px;background:var(--cd);color:var(--ink);font:inherit;margin-bottom:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:12px}
+.pd{background:var(--cd);border:1px solid var(--ln);border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:6px;box-shadow:0 1px 2px rgba(16,24,40,.05)}
+.pd b{font-weight:600}.pd .p{font:700 19px "Bricolage Grotesque",sans-serif;color:var(--act)}.pd small{color:var(--mut)}.pd .b{margin-top:auto;padding:9px}
+.cart{background:var(--cd);border:1px solid var(--ln);border-radius:16px;padding:20px;position:sticky;top:16px;box-shadow:0 8px 28px rgba(16,24,40,.08)}
+.cart h2{font-size:20px;margin-bottom:12px}
+.ln{display:grid;grid-template-columns:1fr auto auto;gap:10px;align-items:center;padding:10px 0;border-bottom:1px solid var(--ln);font-size:14px}
+.q{display:inline-flex;align-items:center;gap:6px}.q button{width:26px;height:26px;border:1px solid var(--ln);background:var(--cd);color:var(--ink);padding:0}
+.tt{display:flex;justify-content:space-between;font:700 21px "Bricolage Grotesque",sans-serif;padding:14px 0}
+label{display:block;font-size:12.5px;font-weight:500;color:var(--mut);margin-bottom:10px}
+label input{display:block;width:100%;margin-top:4px;padding:10px 12px;border:1px solid var(--ln);border-radius:9px;background:var(--cd);color:var(--ink);font:inherit;font-size:15px}
+.acts{display:grid;gap:8px;margin-top:6px}
+.fab{display:none}
+#ts{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:#101828;color:#fff;padding:11px 18px;border-radius:10px;opacity:0;pointer-events:none;max-width:92vw;z-index:60}#ts.on{opacity:1}
+footer{border-top:1px solid var(--ln);padding:22px 0;color:var(--mut);font-size:13.5px}footer .w{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
+footer .lg{background:var(--dk);border-radius:10px;padding:7px 12px;display:inline-block}footer img{height:24px;display:block}
+.sheet{background:#fff;color:#101828;border-top:8px solid #2E7B35;border:1px solid #E4E8E2;border-top-width:8px;border-radius:4px 4px 14px 14px;padding:40px;max-width:800px;margin:20px auto;box-shadow:0 12px 36px rgba(16,24,40,.1)}
+.sheet h2{color:#2E7B35;font-size:30px}.sheet table{width:100%;border-collapse:collapse;margin:20px 0}.sheet th{background:#F1F6F1;color:#2E5B33;font-size:12px;text-transform:uppercase;letter-spacing:.04em;text-align:left;padding:8px 10px}
+.sheet td{padding:10px;border-bottom:1px solid #edf0ea}.sheet .tot{margin-left:auto;width:260px}.sheet .tot div{display:flex;justify-content:space-between;padding:4px 0}.sheet .tot .t{font:700 22px "Bricolage Grotesque",sans-serif;border-top:2px solid #2E7B35;margin-top:6px;padding-top:10px}
+.sheet .hd{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;border-bottom:1px solid #E4E8E2;padding-bottom:20px}.sheet small{color:#667085}
+@media(max-width:860px){.lay{grid-template-columns:1fr}.cart{position:static}.fab{display:flex;position:fixed;left:16px;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:40;background:var(--pr);color:#fff;border:0;padding:14px 18px;font-weight:600;justify-content:space-between;box-shadow:0 10px 30px rgba(0,0,0,.3)}.sheet{padding:22px}}
+@media print{.noprint,header,footer,.demo,.fab,#ts{display:none!important}body{background:#fff}.sheet{border:0;box-shadow:none;margin:0;max-width:none;padding:0}}
+</style>
+</head>
+<body>
+<div id="app"><p class="w mut" style="padding-top:40px">A carregar a loja…</p></div>
+<div id="ts" role="status"></div>
+<script>
+const SB="https://hlcswsbrgmddrhssontj.supabase.co",KEY="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImhsY3N3c2JyZ21kZHJoc3NvbnRqIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODM1MDA5NjUsImV4cCI6MjA5OTA3Njk2NX0.iMHLAk82kT4UukyjIEyGP2azdlJy0WDHI6hQEmJ2iUw";
+const LOGO="data:image/png;base64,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",E=(new URLSearchParams(location.search).get("e")||"demo").toLowerCase();
+const DEMO={empresa:{nome:"Gráfica Exemplo, Lda",nif:"5417000000",endereco:"Rua Direita, Huambo, Angola",whatsapp:""},artigos:[
+{id:"1",nome:"Impressão A4 a cores",preco:150,iva:14,disp:true},{id:"2",nome:"Cartão de visita (cento)",preco:8500,iva:14,disp:true},{id:"3",nome:"Banner 2×1 m",preco:18000,iva:14,disp:true},{id:"4",nome:"Consultoria contabilística",preco:25000,iva:14,disp:true},{id:"5",nome:"Livro escolar",preco:6000,iva:0,disp:true}]};
+const $=q=>document.querySelector(q),f=n=>new Intl.NumberFormat("pt-PT",{minimumFractionDigits:2,maximumFractionDigits:2,useGrouping:"always"}).format(n)+" Kz";
+const esc=s=>String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+let D=null,cart=[],cli={nome:"",nif:"",tel:""},busca="",tt;
+const toast=m=>{const t=$("#ts");t.textContent=m;t.className="on";clearTimeout(tt);tt=setTimeout(()=>t.className="",3000)};
+const pc=a=>a.preco*(1+a.iva/100),tot=()=>cart.reduce((s,l)=>s+l.q*pc(l),0),cnt=()=>cart.reduce((s,l)=>s+l.q,0);
+async function init(){
+ if(E=="demo")D=DEMO;else{try{const r=await fetch(SB+"/rest/v1/rpc/tch_loja",{method:"POST",headers:{apikey:KEY,Authorization:"Bearer "+KEY,"Content-Type":"application/json"},body:JSON.stringify({p_slug:E})});D=r.ok?await r.json():null}catch(e){D=null}}
+ if(!D){$("#app").innerHTML='<div class="w" style="padding:80px 20px;text-align:center"><h1>Loja não encontrada</h1><p class="mut">Este endereço não existe ou a loja não está ativa.</p></div>';return}
+ document.title=D.empresa.nome+" · Loja online";draw()}
+function draw(){
+ const e=D.empresa,l=D.artigos.filter(a=>a.nome.toLowerCase().includes(busca.toLowerCase()));
+ $("#app").innerHTML=`${E=="demo"?'<div class="demo noprint">Loja de exemplo com artigos fictícios. O WhatsApp não é enviado nesta demonstração.</div>':""}
+ <header class="noprint"><div class="w"><div><h1>${esc(e.nome)}</h1><p>${esc(e.endereco||"")}</p></div>${e.whatsapp?`<a class="b wa" href="https://wa.me/${esc(e.whatsapp)}" target="_blank" rel="noopener">Falar no WhatsApp</a>`:""}</div></header>
+ <main class="w noprint"><div class="lay"><section><input class="sr" id="sr" placeholder="Procurar artigos" value="${esc(busca)}" oninput="busca=this.value;lista()" aria-label="Procurar artigos"><div class="grid" id="gr"></div></section>
+ <aside class="cart" id="ct"></aside></div></main>
+ <button class="fab noprint" id="fab" onclick="$('#ct').scrollIntoView({behavior:'smooth'})"></button>
+ <footer class="noprint"><div class="w"><span>${esc(e.nome)}${e.nif?" · NIF "+esc(e.nif):""}</span><a class="lg" href="/" aria-label="Loja criada com Tchitende"><img src="${LOGO}" alt="Tchitende"></a></div></footer>`;
+ lista();carrinho()}
+function lista(){
+ const l=D.artigos.filter(a=>a.nome.toLowerCase().includes(busca.toLowerCase()));
+ $("#gr").innerHTML=l.map(a=>`<div class="pd"><b>${esc(a.nome)}</b><span class="p">${f(pc(a))}</span><small>${a.iva?"IVA "+a.iva+"% incluído":"Isento de IVA"}</small>${a.disp?`<button class="b" onclick="add('${a.id}')">Adicionar</button>`:'<button class="b g" disabled>Indisponível</button>'}</div>`).join("")||'<p class="mut">Nenhum artigo encontrado.</p>'}
+function carrinho(){
+ $("#ct").innerHTML=`<h2>O seu pedido</h2>${cart.length?cart.map((l,i)=>`<div class="ln"><span>${esc(l.nome)}</span><span class="q"><button onclick="qt(${i},-1)" aria-label="Menos">−</button>${l.q}<button onclick="qt(${i},1)" aria-label="Mais">+</button></span><span class="n">${f(l.q*pc(l))}</span></div>`).join(""):'<p class="mut">Adicione artigos para começar.</p>'}
+ <div class="tt"><span>Total</span><span>${f(tot())}</span></div>
+ <label>Nome ou empresa *<input id="cn" value="${esc(cli.nome)}" oninput="cli.nome=this.value" autocomplete="name"></label>
+ <label>NIF (opcional)<input id="cf" value="${esc(cli.nif)}" oninput="cli.nif=this.value" inputmode="numeric"></label>
+ <label>Telefone / WhatsApp *<input id="ctl" value="${esc(cli.tel)}" oninput="cli.tel=this.value" inputmode="tel" autocomplete="tel"></label>
+ <div class="acts"><button class="b wa" onclick="enc()">Encomendar via WhatsApp</button><button class="b" onclick="pf()">Gerar pró-forma (PDF)</button></div>`;
+ const n=cnt();$("#fab").innerHTML=`<span>Ver pedido (${n})</span><span>${f(tot())}</span>`;$("#fab").style.display=n?"":"none"}
+function add(id){const a=D.artigos.find(x=>x.id==id),l=cart.find(x=>x.id==id);l?l.q++:cart.push({...a,q:1});carrinho();toast(a.nome+" adicionado.")}
+function qt(i,d){cart[i].q+=d;if(cart[i].q<=0)cart.splice(i,1);carrinho()}
+function ok(){if(!cart.length){toast("Adicione pelo menos um artigo.");return false}
+ if(!cli.nome.trim()||cli.tel.replace(/\D/g,"").length<9){toast("Indique o seu nome e um telefone válido.");return false}return true}
+function enc(){if(!ok())return;
+ if(!D.empresa.whatsapp){toast(E=="demo"?"Na loja de exemplo o pedido não é enviado.":"Esta loja ainda não tem WhatsApp configurado.");return}
+ const t="Olá! Gostaria de encomendar:\n"+cart.map(l=>"• "+l.q+" × "+l.nome+" ("+f(l.q*pc(l))+")").join("\n")+"\n\nTotal: "+f(tot())+"\n\nNome: "+cli.nome.trim()+(cli.nif.trim()?"\nNIF: "+cli.nif.trim():"")+"\nTelefone: "+cli.tel.trim();
+ window.open("https://wa.me/"+D.empresa.whatsapp.replace(/\D/g,"")+"?text="+encodeURIComponent(t),"_blank","noopener")}
+function pf(){if(!ok())return;
+ const e=D.empresa,d=new Date(),g={};cart.forEach(l=>{g[l.iva]=(g[l.iva]||0)+l.q*l.preco*l.iva/100});
+ const sub=cart.reduce((s,l)=>s+l.q*l.preco,0),iva=tot()-sub,ref="PP-"+d.getFullYear()+String(d.getMonth()+1).padStart(2,"0")+String(d.getDate()).padStart(2,"0")+"-"+String(d.getHours()).padStart(2,"0")+String(d.getMinutes()).padStart(2,"0");
+ $("#app").innerHTML=`<div class="w"><div class="noprint" style="display:flex;gap:8px;padding:18px 0 0"><button class="b g" onclick="draw()">Voltar à loja</button><button class="b" onclick="print()">Imprimir / guardar PDF</button></div>
+ <article class="sheet"><div class="hd"><div><b>${esc(e.nome)}</b><br><small>${e.nif?"NIF "+esc(e.nif)+"<br>":""}${esc(e.endereco||"")}</small></div><div style="text-align:right"><h2>Pró-forma</h2><b>${ref}</b><br><small>${d.toLocaleDateString("pt-PT")}</small></div></div>
+ <p><small>Cliente</small><br><b>${esc(cli.nome)}</b>${cli.nif.trim()?" · NIF "+esc(cli.nif):""}<br><small>${esc(cli.tel)}</small></p>
+ <table><tr><th>Descrição</th><th class="n">Qtd</th><th class="n">Preço</th><th class="n">IVA</th><th class="n">Total</th></tr>${cart.map(l=>`<tr><td>${esc(l.nome)}</td><td class="n">${l.q}</td><td class="n">${f(l.preco)}</td><td class="n">${l.iva}%</td><td class="n">${f(l.q*l.preco)}</td></tr>`).join("")}</table>
+ <div class="tot"><div><span>Subtotal</span><span>${f(sub)}</span></div><div><span>IVA</span><span>${f(iva)}</span></div><div class="t"><span>Total</span><span>${f(tot())}</span></div></div>
+ <p style="margin-top:28px;border-top:2px dashed #c9cdc5;padding-top:12px;font-size:12px;color:#667085">Pró-forma sem valor fiscal. Não substitui a fatura.</p></article></div>`;scrollTo(0,0)}
+init();
+</script>
+</body>
+</html>
